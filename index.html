@@ -2626,7 +2626,7 @@ function spawnBomb(){const c=[];for(let r=0;r<N;r++)for(let k=0;k<N;k++){const q
 <div class="sp-top"><div class="sp-hero"><div class="sp-pyr"><div class="sr"><b style="--n:20"></b></div><div class="sr"><b style="--n:19"></b><b style="--n:18"></b></div><div class="sr"><b style="--n:17"></b><b style="--n:16"></b><b style="--n:15"></b></div><div class="sr"><b style="--n:14"></b><b style="--n:13"></b><b style="--n:12"></b><b style="--n:11"></b></div><div class="sr"><b style="--n:10"></b><b style="--n:9"></b><b style="--n:8"></b><b style="--n:7"></b><b style="--n:6"></b></div></div><div class="sp-sand"></div></div>
 <h1><em>العجائب</em><span>7</span></h1><p>طابق الأحجار، وشيّد عجائب العالم القديم حجراً حجراً</p>
 <div class="sp-row"><span style="--i:0">🔺</span><span style="--i:1">🌿</span><span style="--i:2">🏛️</span><span style="--i:3">⚡</span><span style="--i:4">⚱️</span><span style="--i:5">🗿</span><span style="--i:6">🗼</span></div></div>
-<div class="sp-bot"><div class="ld"><i></i></div><button id="splBtn" type="button">ابدأ اللعب</button><small>٧ عجائب ✦ ٤٩ مرحلة</small><small id="verTag" dir="ltr" style="display:block;margin-top:6px;opacity:.9;font-size:13px;font-weight:700;letter-spacing:.5px">v9 · 661bbb56</small></div></div><div id="netb">غير متصل — اللعبة تعمل بدون إنترنت</div>
+<div class="sp-bot"><div class="ld"><i></i></div><button id="splBtn" type="button">ابدأ اللعب</button><small>٧ عجائب ✦ ٤٩ مرحلة</small><small id="verTag" dir="ltr" style="display:block;margin-top:6px;opacity:.9;font-size:13px;font-weight:700;letter-spacing:.5px">v10 · 9712c8d6</small></div></div><div id="netb">غير متصل — اللعبة تعمل بدون إنترنت</div>
 <script>
 (function(){
 const g=k=>{try{return localStorage.getItem(k)}catch(e){return null}},st=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
@@ -5823,6 +5823,16 @@ html body #mapScroll.saga:not(#_){padding:0!important;background:#7cc6d8}
 @keyframes sgTw{from{opacity:.25;scale:.7}to{opacity:1;scale:1.2}}
 .sg-node.boss:not(.lock){animation:sgGlow 1.8s ease-in-out infinite alternate}
 @keyframes sgGlow{to{box-shadow:0 4px 0 #9a5e0c,0 0 18px 4px #ffd34a}}
+/* v+: توضيح الخريطة */
+.sg-chip{height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
+.sg-chip small{font:800 10px/1 Tajawal,sans-serif;color:#4a2e10}
+.sg-chip.cur small{color:#fff}
+.sg-key{display:flex;flex-wrap:wrap;justify-content:center;gap:3px 10px;padding:6px 0 0;color:#fff3d6;font:700 11px/1.2 Tajawal,sans-serif}
+.sg-key span{display:inline-flex;align-items:center;gap:4px}
+.sg-key .k{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid #fff}
+.sg-key .k.cur{background:#e0402a}.sg-key .k.open{background:#3d79cc}.sg-key .k.done{background:#f5b82e}.sg-key .k.lock{background:#8f8a7f}
+.sg-help{text-align:center;color:#ffe08a;font:700 11.5px/1.3 Tajawal,sans-serif;padding-top:3px}
+.sg-pin em{position:absolute;left:50%;top:-22px;translate:-50% 0;white-space:nowrap;background:#e0402a;color:#fff;font:800 11px/1 Tajawal,sans-serif;padding:3px 8px;border-radius:9px;border:1.5px solid #fff;font-style:normal;box-shadow:0 2px 4px #0005}
 .sg-sheet{display:none;position:absolute;inset:0;z-index:20;background:#000a;align-items:flex-end;justify-content:center}
 .sg-sheet.on{display:flex}
 .sg-card{position:relative;width:min(100%,440px);padding:18px 18px 22px;border-radius:24px 24px 0 0;background:linear-gradient(#fffaf0,#f6e1b4);border-top:4px solid #e2a638;text-align:center;color:#3d2508;font-family:Tajawal,sans-serif;animation:sgUp .3s ease-out}
@@ -5897,7 +5907,7 @@ ${deco}${river}</svg>`;
   for(let k=0;k<7;k++){const i=first+k,lock=i>mx,isCur=i===cur&&!lock,dn=sr[i]>0,n=Math.min(3,sr[i]|0);
     const c=lock?"lock":isCur?"cur":dn?"done":"open",pos=`left:${X(w,k)/VW*100}%;top:${Y(k)/H*100}%`;
     nodes+=`<button class="sg-node ${c}${k===6?" boss":""}" data-l="${i}" style="${pos}" aria-label="المرحلة ${k+1} من ${esc(WN[w][0])}${lock?" مقفلة":""}"><b>${lock?"🔒":k+1}</b>${!lock&&n?`<span class="st">${"★".repeat(n)}</span>`:""}</button>`;
-    if(isCur){const kp=k>0?k-1:k;pin=`<div class="sg-pin" data-to="${pos}" style="left:${X(w,kp)/VW*100}%;top:${Y(kp)/H*100}%"><div><span>👷</span></div></div>`}}
+    if(isCur){const kp=k>0?k-1:k;pin=`<div class="sg-pin" data-to="${pos}" style="left:${X(w,kp)/VW*100}%;top:${Y(kp)/H*100}%"><em>أنت هنا</em><div><span>👷</span></div></div>`}}
   let cnt=0;for(let i=first;i<first+7;i++)if(sr[i]>0)cnt++;
   let pic="";try{pic=window.__wonderPic?window.__wonderPic(w):""}catch(e){}
   const gate=locked&&w>0?`<div class="sg-gate" style="top:${(H-46)/H*100}%">🔒 أكمل ${esc(WN[w-1][0])} لعبور الجسر</div>`:"";
@@ -5909,8 +5919,8 @@ function draw(){
   let mx=0,sr={},cur=0;try{mx=maxL;sr=stars||{};cur=Math.max(0,Math.min(T-1,lvl))}catch(e){}
   const starsTotal=Object.values(sr).reduce((a,b)=>a+(+b||0),0);
   const wd=w=>{for(let i=w*7;i<w*7+7;i++)if(!(sr[i]>0))return false;return true};
-  let chips="",nd=0;for(let w=0;w<7;w++){const dn=wd(w);if(dn)nd++;const c=w*7>mx?"lock":(cur/7|0)===w?"cur":dn?"done":"";chips+=`<button class="sg-chip ${c}" data-z="${w}" aria-label="${esc(WN[w][0])}">${WN[w][1]}</button>`}
-  let o=`<div class="sg-nav"><div class="sg-sum"><span>المرحلة <b>${cur+1}/${T}</b></span><span>★ <b>${starsTotal}/${T*3}</b></span><span>🏛️ <b>${nd}/7</b></span></div><div class="sg-chips">${chips}</div><div class="sg-toast"></div></div>`;
+  let chips="",nd=0;for(let w=0;w<7;w++){const dn=wd(w);if(dn)nd++;const c=w*7>mx?"lock":(cur/7|0)===w?"cur":dn?"done":"";chips+=`<button class="sg-chip ${c}" data-z="${w}" aria-label="${esc(WN[w][0])}" data-n="${esc(WN[w][0])}">${WN[w][1]}<small>${w+1}</small></button>`}
+  let o=`<div class="sg-nav"><div class="sg-sum"><span>المرحلة <b>${cur+1}/${T}</b></span><span>★ <b>${starsTotal}/${T*3}</b></span><span>🏛️ <b>${nd}/7</b></span></div><div class="sg-chips">${chips}</div><div class="sg-key"><span><i class="k cur"></i>أنت هنا</span><span><i class="k open"></i>مفتوحة</span><span><i class="k done"></i>مُنجزة ★</span><span><i class="k lock"></i>مقفلة</span><span>👑 تُكمل العجيبة</span></div><div class="sg-help">ابدأ من الأسفل واصعد ↑ · اضغط أي رقم لتلعب المرحلة</div><div class="sg-toast"></div></div>`;
   for(let w=6;w>=0;w--)o+=zone(w,mx,sr,cur);
   o+=`<button class="sg-go" data-l="${cur}">▶ تابع اللعب<small>المرحلة ${cur%7+1} — ${esc(WN[cur/7|0][0])}</small></button>`;
   return o;
@@ -5930,7 +5940,7 @@ function openX(){sh.classList.remove("on");open();setTimeout(spy,150);requestAni
 const toast=m=>{const t=sc.querySelector(".sg-toast");if(!t)return;t.textContent=m;t.classList.remove("on");void t.offsetWidth;t.classList.add("on")};
 sc.addEventListener("click",e=>{
   const c=e.target.closest(".sg-chip");
-  if(c){const z=sc.querySelector('.sg-zone[data-w="'+c.dataset.z+'"]');const n=z&&(z.querySelector(".sg-node.cur")||z.querySelector(".sg-node:not(.lock)")||z.querySelector(".sg-node"));
+  if(c){toast("العجيبة "+(+c.dataset.z+1)+" · "+c.dataset.n);const z=sc.querySelector('.sg-zone[data-w="'+c.dataset.z+'"]');const n=z&&(z.querySelector(".sg-node.cur")||z.querySelector(".sg-node:not(.lock)")||z.querySelector(".sg-node"));
     if(n){const a=sc.getBoundingClientRect(),b=n.getBoundingClientRect();sc.scrollTo({top:sc.scrollTop+b.top-a.top-sc.clientHeight*.55,behavior:"smooth"})}return}
   if(e.target.closest(".sg-node.lock")){let mx=0;try{mx=maxL}catch(_){}toast("🔒 أكمل المرحلة "+(mx%7+1)+" من "+WN[mx/7|0][0]+" أولاً")}
 });
