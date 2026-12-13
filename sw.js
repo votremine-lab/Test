@@ -1,4 +1,4 @@
-const C="game2-v57-builder",F=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png"];
-self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(c=>Promise.all(F.map(u=>fetch(new Request(u,{cache:"reload"})).then(r=>{if(!r.ok)throw new Error(u);return c.put(u,r)})))).then(()=>self.skipWaiting())));
+const C="game2-v69-clearwords",F=["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","firebase-config.js"];
+self.addEventListener("install",e=>e.waitUntil(caches.open(C).then(async c=>{for(const u of F){const old=/^(assets)\//.test(u)&&await caches.match(u);if(old){await c.put(u,old);continue}const r=await fetch(new Request(u,{cache:"reload"}));if(!r.ok)throw new Error(u);await c.put(u,r)}await self.skipWaiting()})));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("game2-")&&x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
-self.addEventListener("fetch",e=>{if(e.request.method==="GET")e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});
+self.addEventListener("fetch",e=>{if(e.request.method!=="GET")return;const font=/^https:\/\/fonts\.(googleapis|gstatic)\.com\//.test(e.request.url);e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(n=>{if(font&&(n.ok||n.type==="opaque")){const k=n.clone();e.waitUntil(caches.open(C).then(c=>c.put(e.request,k)))}return n})))});

@@ -1,7 +1,132 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><style id="i18n-css">
+html[data-lang="en"] *{direction:ltr!important}
+html[data-lang="en"] #splash h1{direction:rtl!important}
+html[data-lang="en"] body{font-family:Tajawal,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html[data-lang="en"] button,html[data-lang="en"] .mb{letter-spacing:0}
+html[data-lang="en"] #mn .mb,html[data-lang="en"] .pu button{line-height:1.25}
+html body #splash>#langSw{position:absolute!important;top:max(14px,env(safe-area-inset-top));right:14px;left:auto;z-index:5;padding:8px 14px;border-radius:20px;background:#fffaf0e6;color:#3d2b1a;border:2px solid #e2a638;font:700 14px Tajawal,system-ui,sans-serif;cursor:pointer;box-shadow:0 3px 0 #c58a2b;direction:ltr!important;user-select:none}
+html body #splash>#langSw:active{transform:translateY(2px);box-shadow:0 1px 0 #c58a2b}
+#langMn{margin:6px auto}
+html[data-lang="en"] .wonder-tutorial-card,html[data-lang="en"] .wonder-tutorial-rule,html[data-lang="en"] #op .wonder-tutorial-heading,html[data-lang="en"] .quality-panel,html[data-lang="en"] #ach,html[data-lang="en"] #op .warn-row,html[data-lang="en"] .xpanel,html[data-lang="en"] #mn .howto li,html[data-lang="en"] #miss,html[data-lang="en"] #gCard button.shi.wide .sn{text-align:left!important}
+</style>
+<script id="i18n-js">/* i18n: طبقة اللغة (عربي / English) — تترجم النصوص العربية أثناء التشغيل بقاموس مدمج */
+(function(){
+"use strict";
+var D={"،": ",", "، والمزدوج": ", and double ones", "آاه": "Aah", "آخ": "Ouch", "آخر حفظ: الآن": "Last saved: just now", "أتممت جزيرة الأساطير": "Legends Island completed", "أتممت كل التحدّيات السرّية": "All secret challenges completed", "أثر جديد في متحفك": "New relic in your museum", "أحجار": "Stones", "أحجار (خط أو": "stones (line or", "أحجار الأساطير": "Legend Stones", "أحجار جديدة": "New stones", "أحجار حوله": "stones around it", "أحجار داكنة متوهجة لأعظم العجائب: منارة الإسكندرية": "Dark glowing stones for the greatest wonder: the Lighthouse of Alexandria", "أحجار رخامية بإطار ذهبي تظهر من عجيبة هيكل أرتميس": "Gold-framed marble stones appear from the Temple of Artemis wonder", "أحجار كريستالية بأوجه لامعة تبدأ من ضريح موسولوس": "Crystal stones with shiny facets start from the Mausoleum of Mausolus", "أحجار مذهّبة": "Gilded stones", "أحسنت": "Well done", "أحسنت! المربعات الكريمية تتحطم بالمطابقة فوقها. حطّمها كلها قبل نفاد الحركات. جرّب حركة ثانية": "Well done! Cream squares shatter when you match on top of them. Break them all before you run out of moves. Try another move", "أحسنت، تقدّم جميل": "Well done, nice progress", "أخرجوني": "Get me out", "أداء أسطوري": "Legendary performance", "أربطتي أقوى من حجارتك. لن يأخذ الختم أحد": "My bandages are stronger than your stones. No one will take the seal", "أرتميس: قيثارة يونانية مشرقة وناي رقيق": "Artemis: a bright Greek lyre and a soft flute", "أرسل رمزك لصديق والصق رمزه لتتنافسا أسبوعياً": "Send your code to a friend and paste theirs to compete weekly", "أرسل رمزي لصديق": "Send my code to a friend", "أسد بوابة عشتار": "Ishtar Gate Lion", "أسطوري": "Legendary", "أسقط طاقة الزعيم": "Drain the boss's health", "أسقطت طاقة الزعيم": "You drained the boss's health", "أشرقتَ أخيراً! رودس كلها تنتظر تمثالها": "You finally shine! All of Rhodes awaits its statue", "أصبت كاهن المعبد! بقي": "You hit the Temple Priest! Left:", "أصبت نقطة الضعف": "You hit the weak spot", "أصبت نقطة ضعف الدرع": "You hit the shield's weak spot", "أضف / حدّث": "Add / update", "أطفئوا النار وإلا ابتلعتُ الميناء": "Put out the fire or I'll swallow the harbor", "أعد المحاولة": "Try again", "أعد ترتيب اللوحة": "Rearrange the board", "أعدتَ التحدّي بنجاح": "You retook the challenge successfully", "أعمدة حجرية": "Stone columns", "أغلال": "Shackles", "أغلال الظلام": "Shackles of Darkness", "أغلال جديدة": "New shackles", "أفضل نتيجة": "Best score", "أفضل نقاط": "Best points", "أقصى عدد أحجار مرئية في الجو معاً": "Most stones visible in the air at once", "أكمل التحدّيات الجانبية السبعة": "Complete the seven side challenges", "أكمل مراحل البناء لتظهر العجائب في مدينتك": "Complete the building stages to reveal the wonders in your city", "أكملها": "Complete them", "ألقت صخرة": "threw a rock", "أميرة بابل": "Princess of Babylon", "أميرة بابل الحجرية": "Stone Princess of Babylon", "أميرة بابل الحجرية — زعيمة العجيبة": "Stone Princess of Babylon — the wonder's boss", "أنا": "Me", "أنا لا أتكلم كثيراً. ابنِ، وسأحكم": "I don't talk much. Build, and I will judge", "أنت رائع اليوم": "You're wonderful today", "أنت موهوب": "You're talented", "أنت هنا": "You are here", "أنجز 3 تحديات اليوم": "Complete 3 challenges today", "أنجزت": "Completed", "أنجزته اليوم — العب مرة أخرى للمتعة": "You completed it today — play again for fun", "أنزل الصخرة": "Lower the rock", "أنهيت العجيبة بكل مراحلها": "You finished the wonder with all its stages", "أنهِ 10 مراحل": "Finish 10 levels", "أنهِ 10 مراحل هذا الأسبوع": "Finish 10 levels this week", "أنهِ 3 عجائب": "Finish 3 wonders", "أنهِ التحدّي السابق أولاً": "Finish the previous challenge first", "أنهِ المراحل والتحدّيات لفتحها": "Finish the levels and challenges to unlock them", "أنهِ المرحلة": "Finish the level", "أنهِ عجيبة كاملة": "Finish a full wonder", "أنهِ كل المراحل الـ": "Finish all", "أهرامات مصر": "Pyramids of Egypt", "أهلاً أيها البنّاء": "Welcome, builder", "أهلاً أيها البنّاء! سنشيّد معاً الهرم الأكبر للملك خوفو. طابق الأحجار لتصعد الكتل إلى الورشة": "Welcome, builder! Together we will build the Great Pyramid for King Khufu. Match the stones so the blocks rise to the worksite", "أو": "or", "أول عجيبة": "First wonder", "أُحرق هيكل أرتميس في أفسس عام 356 ق.م على يد رجل أراد الشهرة، وأُعيد بناؤه بعد ذلك": "The Temple of Artemis at Ephesus was burned in 356 BC by a man who wanted fame, and was rebuilt afterward", "أُرسل رابط إعادة التعيين إلى بريدك": "A reset link was sent to your email", "أُف": "Ugh", "أُلغيت المطرقة": "The hammer was cancelled", "أُنجز": "Done", "أُنجز التحدّي الجانبي": "Side challenge completed", "أُنجز التحدّي السرّي": "Secret challenge completed", "إعادة المرحلة": "Restart level", "إعادة ضبط التقدم": "Reset progress", "إغلاق": "Close", "إلى الأبد": "Forever", "إن بدأت مرحلة أخرى ستخسر": "If you start another level you will lose", "إنشاء حساب جديد": "Create new account", "إيداع الحجر في المخزن": "Deposit the stone in storage", "إيقاف الجزيئات المتعددة على الهواتف": "Disable multiple particles on phones", "إيقاف مؤقت": "Paused", "ابدأ": "Start", "ابدأ البناء": "Start building", "ابدأ التحدّي": "Start challenge", "ابدأ الجديدة": "Start a new one", "ابدأ العجيبة من أولها": "Start the wonder from the beginning", "ابدأ اللعب": "Play", "ابدأ سلسلة أيام جديدة": "Start a new day streak", "اجتمعنا كلنا لأجلك": "We all gathered for you", "اجمع": "Collect", "اجمع 200 عملة": "Collect 200 coins", "اجمع 5 أحجار": "Collect 5 stones", "اجمع 50 من": "Collect 50", "اجمع آثار العجائب وزيّن مدينتك بعملاتك": "Collect wonder relics and decorate your city with your coins", "اجمع الأحجار المطلوبة": "Collect the required stones", "اجمع الأحجار المطلوبة قبل نفاد الحركات": "Collect the required stones before you run out of moves", "احفظ هذا الرمز في مكان آمن (ملاحظات أو رسالة لنفسك": "Keep this code somewhere safe (notes or a message to yourself", "اختر حجر": "Pick a stone", "اختر حجراً": "Pick a stone", "اختر حجراً عادياً لا توجد عليه عقبة": "Pick a normal stone with no obstacle on it", "اختفى حارس أنوبيس وترك جوهرة سحرية": "Anubis's guard vanished and left a magic gem", "ادعُ صديقاً": "Invite a friend", "استعاد الأسد قوته": "The lion regained his strength", "استعاد الكاهن قوته": "The priest regained his strength", "استعادت الأميرة قوتها": "The princess regained her strength", "استعمل": "Use", "استلمت هدية اليوم": "You received today's gift", "استلمتَ جائزة هذا الصندوق من قبل": "You already received this chest's prize", "استلمتَها سابقاً": "You already received it", "استيراد": "Import", "استيقظ أسد عشتار": "Ishtar's lion awakens", "استيقظت أميرة بابل من تمثالها": "The Princess of Babylon awoke from her statue", "اسحب الحجر المضيء نحو جاره لتصنع صفاً من 3 أحجار متشابهة": "Drag the glowing stone toward its neighbor to make a row of 3 matching stones", "اسحب حجراً نحو جاره لتبديلهما وكوّن 3 أو أكثر من الشكل نفسه": "Drag a stone toward its neighbor to swap them and make 3 or more of the same shape", "اسحب حجراً نحو حجر مجاور لتبديلهما. كوّن ثلاثة أو أكثر، وحطّم المربعات قبل نفاد الحركات. أربعة": "Drag a stone toward an adjacent stone to swap them. Make three or more, and smash the squares before you run out of moves. Four", "اسمك": "Your name", "اشترِ حياة": "Buy a life", "اضغط": "Tap", "اضغط ثانية": "Tap again", "اضغط للإغلاق": "Tap to close", "اضغط مرة أخرى للتأكيد — سيُحذف كل تقدمك": "Tap again to confirm — all your progress will be deleted", "افتح الصندوق": "Open the chest", "اكتب بريدك أولًا": "Enter your email first", "اكتمل التحدي": "Challenge complete", "اكتمل التحدّي": "Challenge complete", "اكتمل بناء العجيبة": "Wonder construction complete", "اكتملت": "Completed", "اكتملت الأختام، وعاد مخطط المعمار الأول": "The seals are complete, and the first architect's blueprint is restored", "اكتملت العجائب السبع": "The seven wonders are complete", "اكتملت العجيبة": "The wonder is complete", "اكتملت المرحلة": "Level complete", "اكتملت مدينتك! لقد بنيت عجائب العالم السبع": "Your city is complete! You built the seven wonders of the world", "الأحجار المذهّبة": "Gilded stones", "الأسد يستعد لـ": "The lion is preparing", "الأغلال": "Shackles", "الأغلال / السلاسل": "Shackles / chains", "الألقاب": "Titles", "الأميرة تستعد لـ": "The princess is preparing", "الأول": "First", "الإعدادات": "Settings", "الإعدادات — شيّد عجائب الدنيا حجراً حجراً": "Settings — build the wonders of the world stone by stone", "الاكتمال المهيب": "Majestic completion", "الاهتزاز اللمسي": "Haptic vibration", "البريد أو كلمة المرور غير صحيحة": "Incorrect email or password", "البريد الإلكتروني": "Email", "البريد الإلكتروني غير صالح": "Invalid email address", "البقاء في المرحلة": "Stay on level", "البنّاء": "Builder", "البنّاء الأول": "First Builder", "التالي": "Next", "التالية": "Next", "التقدم": "Progress", "التقدّم متزامن": "Progress synced", "التوابيت المرقّمة": "Numbered coffins", "الثالث": "Third", "الثاني": "Second", "الجائزة": "Prize", "الجاذبية تحت أمري": "Gravity is under my command", "الجذور": "Roots", "الجزيرة السرّية": "The Secret Island", "الحافة السفلية للمدماك الحالي": "Bottom edge of the current course", "الحافة العلوية": "Top edge", "الحجر المقيّد لا يتحرك. حرّره بمطابقته مع جيرانه": "The chained stone doesn't move. Free it by matching it with its neighbors", "الحجر المقيّد لا يتحرك. حرّره بمطابقته مع جيرانه، والمزدوج": "The chained stone doesn't move. Free it by matching it with its neighbors, and the double one", "الحجر المقيّد لا يتحرك. طابقه مع جيرانه لتحريره؛ السلسلة المزدوجة تحتاج إلى مطابقتين": "The chained stone doesn't move. Match it with its neighbors to free it; the double chain needs two matches", "الحجر مغمور بالموج! انتظر انحساره أو طابق بجانبه": "The stone is submerged by the wave! Wait for it to recede or match beside it", "الحجر مقيّد! طابق بجواره لتحريره": "The stone is chained! Match next to it to free it", "الحدائق المعلقة": "The Hanging Gardens", "الحركات": "Moves", "الحفظ السحابي": "Cloud save", "الخامس": "Fifth", "الخروج من المرحلة؟": "Leave the level?", "الخريطة": "Map", "الدخول بحساب": "Sign in with", "الدرع المكسور": "Broken shield", "الدرع المكسور (تتحرر الأحجار المحمية) ثم يختفي ويترك جوهرة سحرية": "Broken shield (protected stones are freed) then it vanishes and leaves a magic gem", "الدرع امتص الضربة! وضع الدفاع": "The shield absorbed the blow! Defense mode", "الرابع": "Fourth", "الرصيد": "Balance", "الرمال": "Sands", "الرمز غير صالح": "Invalid code", "الرمز غير صحيح": "Incorrect code", "الزعيم": "Boss", "الزعيم دخل مرحلة الغضب": "The boss entered rage mode", "الزعيم غاضب": "The boss is angry", "الزعيم قيّد الأحجار": "The boss chained the stones", "الزعيم يهاجم كل 5 حركات صحيحة. احتفظ بالقدرات الخاصة لللحظات الحاسمة، وانهِ البناء سريعاً": "The boss attacks every 5 valid moves. Save special abilities for critical moments, and finish building quickly", "الزهرة الذهبية": "Golden Flower", "السابع": "Seventh", "السابقة": "Previous", "السادس": "Sixth", "السوق": "Market", "الشرح التفاعلي": "Interactive tutorial", "الصخرة": "Rock", "الصخرة تغطي الخانة. المطابقة الأولى بجوارها تشققها والثانية تكسرها، والمعزز يكسرها فوراً": "The rock covers the cell. The first match beside it cracks it and the second breaks it, and a booster breaks it instantly", "الصخرة لا تتحرك بالتبديل. طابق الأحجار تحتها لتسقط حتى تصل إلى أسفل العمود فتُجمع. لا تكتمل المرحلة قبل إنزال كل الصخور": "The rock doesn't move when swapped. Match the stones beneath it so it falls until it reaches the bottom of the column and is collected. The level isn't complete until all rocks are lowered", "الصخور": "Rocks", "الصعوبة": "Difficulty", "الصق رمز التقدم هنا": "Paste the progress code here", "الصق رمز صديقك هنا": "Paste your friend's code here", "الصوت": "Sound", "الضباب": "Fog", "العامل يجمع حجراً من الكومة": "The worker collects a stone from the pile", "العامل يحمل حجراً إلى موقع البناء": "The worker carries a stone to the building site", "العامل ينقل الحجر إلى المخزن": "The worker moves the stone to storage", "العب": "Play", "العب مجدداً": "Play again", "العب من جديد": "Play again", "العجائب": "Wonders", "العجائب المكتملة": "Completed wonders", "العجائب 7 — مغامرة مطابقة الأحجار وبناء عجائب العالم القديم في أجواء حضارية تاريخية": "7 Wonders — a stone-matching adventure to build the wonders of the ancient world in a historical civilization setting", "العجيبة": "Wonder", "العجيبة التالية": "Next wonder", "العقبة الأثرية لا يمكن تبديلها؛ أزلها بمطابقة الأحجار الملاصقة لها مرة واحدة": "The relic obstacle can't be swapped; remove it by matching the stones adjacent to it once", "العودة": "Back", "العودة للخريطة": "Back to map", "الفصل": "Chapter", "القدرات والمعززات": "Power-ups and boosters", "القطعة الأثرية": "The relic", "القلوب ممتلئة": "Hearts are full", "الكاهن حوّل خانة إلى حديد": "The priest turned a cell to iron", "الكاهن منهك! طابق بجواره الآن لإصابته": "The priest is exhausted! Match next to him now to hit him", "الكاهن وعدني بشمس لا تغيب. امنحني سبباً لأصدّقك أنت": "The priest promised me a sun that never sets. Give me a reason to believe you", "الكوبرا الفرعونية": "Pharaonic Cobra", "الكوبرا تحذّرك": "The cobra warns you", "الكوبرا في وضع الهجوم": "The cobra is in attack mode", "اللحاق بي صعب": "Catching me is hard", "اللعبة متوقفة الآن. يمكنك أخذ استراحة، تابع عندما تكون جاهزاً": "The game is paused. You can take a break, continue when you're ready", "اللمسات الدقيقة": "Fine details", "المؤثرات": "Effects", "المتحف": "Museum", "المخزن": "Storage", "المراحل": "Levels", "المراحل المفتوحة": "Unlocked levels", "المرحلة": "Level", "المرحلة التالية": "Next level", "المشاركة غير متاحة في هذا المتصفح": "Sharing isn't available in this browser", "المطبّق": "The Enforcer", "المعبد لي": "The temple is mine", "المعلّم": "Master", "المنارة تؤذي عينيّ": "The lighthouse hurts my eyes", "المهام": "Tasks", "الموسيقى": "Music", "المومياء الحارسة": "Guardian Mummy", "المومياء الحارسة — زعيمة العجيبة": "Guardian Mummy — the wonder's boss", "المومياء الحبيسة": "Trapped Mummy", "المومياء تمدّ ضماداتها! حركة واحدة قبل الهجوم": "The mummy stretches out her bandages! One move before the attack", "المومياء على وشك التحرر": "The mummy is about to break free", "النار": "Fire", "النار تحرق جارتها": "The fire burns its neighbor", "النجوم": "Stars", "النصر لبابل": "Victory for Babylon", "النقاط": "Points", "النقوش والزخارف": "Engravings and ornaments", "الهرم الأكبر": "The Great Pyramid", "الهرم الأكبر بالجيزة": "The Great Pyramid of Giza", "الهرم: ناي صحراوي وقيثارة مصرية هادئة": "The Pyramid: a desert flute and a calm Egyptian lyre", "اليوم": "today", "امتلأت قلوبك": "Your hearts are full", "انتشرت الجذور": "The roots spread", "انتصرت على الزعيم": "You defeated the boss", "انتصرتُ": "I won", "انتهت ألاعيبك أيها الكاهن": "Your tricks are over, priest", "انتهت المحاولات": "Out of attempts", "اندفاع": "Charge", "انسخ النص": "Copy the text", "انسخ يدوياً": "Copy manually", "انفتح الطريق": "The way is open", "انفجار شامل": "Total blast", "انفجر التابوت": "The coffin exploded", "انفكت بعض الأربطة": "Some bandages came loose", "انقر القدرة مرة واحدة لتفعيلها (تُحتسب حركة": "Tap the power-up once to activate it (counts as a move", "انقر المعزز الخاص مرة واحدة لتفعيله مباشرة، أو بدّله مع حجر مجاور": "Tap the special booster once to activate it directly, or swap it with an adjacent stone", "انقضاض": "Pounce", "انكسر الدرع! الأحجار المحمية صارت حرّة": "The shield broke! The protected stones are free", "انهيار صخري": "Rockslide", "بابل: لحن متحرك وحديقة مزدهرة مع أجراس": "Babylon: a moving melody and a blooming garden with bells", "بدّل قطعتين خاصتين متجاورتين لتدمجهما في انفجار أقوى": "Swap two adjacent special pieces to merge them into a stronger blast", "بدّله مع حجر مجاور لإزالة جميع الأحجار من شكل ذلك الحجر": "Swap it with an adjacent stone to remove all stones of that stone's shape", "بدّلها مع حجر مجاور أو انقرها لتدمير 15 إلى 20 حجراً عشوائياً من اللوحة": "Swap it with an adjacent stone or tap it to destroy 15 to 20 random stones on the board", "برق زيوس": "Zeus's Lightning", "بطل حقيقي": "True hero", "بعد تفعيل 4 معززات تظهر زهرة ذهبية تدمّر 15–20 حجراً عشوائياً": "After activating 4 boosters a golden flower appears that destroys 15–20 random stones", "بعد تفعيل 4 معززات تظهر زهرة؛ بدّلها أو انقرها لتدمير 15–20 حجراً عشوائياً": "After activating 4 boosters a flower appears; swap it or tap it to destroy 15–20 random stones", "بعض الأربطة مفكوكة": "Some bandages are loose", "بقي إنهاء كل المراحل لفتح الجزيرة السرّية": "Finish all the levels to unlock the Secret Island", "بقي رباط": "One bandage left", "بقي كاهن المعبد! اهزمه لإكمال المرحلة": "The Temple Priest remains! Defeat him to complete the level", "بكل أدب": "Politely", "بلغ ارتفاع تمثال رودس العملاق نحو 33 متراً، وانهار بزلزال بعد نحو 54 سنة من بنائه": "The Colossus of Rhodes stood about 33 meters tall and collapsed in an earthquake about 54 years after it was built", "بلغ ارتفاع منارة الإسكندرية نحو 100 متر أو أكثر، وبقيت ترشد السفن قرابة ألف سنة": "The Lighthouse of Alexandria stood about 100 meters tall or more, and guided ships for nearly a thousand years", "بمخالب السحر": "With claws of magic", "بناء الأعلى": "Building the top", "بنيت كل العجائب. النقاط": "You built all the wonders. Points", "بنيتَ بصبر لا بطمع": "You built with patience, not greed", "بنيتُ": "I built", "بنّاء ماهر": "Skilled builder", "بُني الهرم الأكبر نحو 2560 ق.م للملك خوفو، وبقي أعلى بناء في العالم قرابة 3800 سنة": "The Great Pyramid was built around 2560 BC for King Khufu, and remained the tallest structure in the world for about 3,800 years", "بُني ضريح موسولوس في هاليكارناسوس نحو 350 ق.م، ومن اسمه جاءت كلمة «ضريح» في لغات كثيرة": "The Mausoleum of Mausolus was built at Halicarnassus around 350 BC, and the word \"mausoleum\" in many languages comes from his name", "تابع": "Continue", "تابع اللعب": "Keep playing", "تابع من المرحلة": "Continue from level", "تاج عمود": "Column capital", "تجميع الأحجار": "Gathering stones", "تجمّد": "Frozen", "تحتاج قلبين ناقصين": "Needs at least 2 missing hearts", "تحتاج مطابقتين. الهدف: حطّم كل المربعات": "Needs two matches. Goal: smash all the squares", "تحدي اليوم": "Today's challenge", "تحدٍّ": "Challenge", "تحدٍّ جانبي اختياري": "Optional side challenge", "تحدٍّ جديد": "New challenge", "تحدٍّ سرّي": "Secret challenge", "تحدّي": "Challenge", "تحدّي الأحجار": "Stone Challenge", "تحدّي الأسطورة": "Legend Challenge", "تحذيرية": "Warning", "تحررت المومياء! مكافأة خاصة": "The mummy is free! Special reward", "تحوّل سحري": "Magic transformation", "تخطي": "Skip", "تخطي الشرح": "Skip tutorial", "تدمّر الصف والعمود، والزهرة": "destroy the row and column, and the flower", "تدمّر الصف، وخمسة (خط أو": "destroys the row, and five (line or", "تراجع الأسد متألماً": "The lion retreated in pain", "ترتيب الأصدقاء": "Friends ranking", "ترتيب هذا الأسبوع": "This week's ranking", "تسجيل الخروج من السحابة": "Sign out of the cloud", "تشتعل النار في حجر، وبعد حركتين تحرق جاره وتسرق منك حركة. أطفئها بمطابقة الحجر المشتعل": "Fire ignites a stone, and after two moves it burns its neighbor and steals a move from you. Put it out by matching the burning stone", "تصدير التقدم": "Export progress", "تطور المدينة": "City growth", "تظهر بعد 4 معززات": "appears after 4 boosters", "تعال ابنِ العجائب السبع معي في لعبة العجائب": "Come build the seven wonders with me in the 7 Wonders game", "تعب الأسد! طابق بجوار صدره الآن": "The lion is tired! Match next to his chest now", "تعبت": "Tired", "تعبت الأميرة! طابق بجوارها الآن": "The princess is tired! Match next to her now", "تعذّر الحفظ (تحقق من الاتصال": "Couldn't save (check your connection", "تعذّر تسجيل الدخول": "Couldn't sign in", "تعذّرت المزامنة": "Sync failed", "تعذّرت المزامنة، تحقق من الاتصال": "Sync failed, check your connection", "تعرّف على عقبة العجيبة وبقية العوائق والقدرات قبل بدء اللعب": "Learn about the wonder's obstacle and the other obstacles and abilities before you start playing", "تغطي الخانة؛ المطابقة الأولى بجوارها تشققها، والثانية تكسرها. ويمكن للمعزز تكسيرها فوراً": "It covers the cell; the first match beside it cracks it, and the second breaks it. A booster can break it instantly", "تفادت الأميرة! انتظر حتى يتعب": "The princess dodged! Wait until she's tired", "تفادى الأسد! انتظر حتى يتعب": "The lion dodged! Wait until he's tired", "تفادى الكاهن! اضربه بعد أن يُنهك من تعويذته": "The priest dodged! Strike him after he's exhausted by his spell", "تفعيل القدرة": "Activate power-up", "تقدم بناء العجيبة": "Wonder construction progress", "تقدّم البناء": "Construction progress", "تقدّمك": "Your progress", "تقريباً": "Almost", "تقف تمثالاً حجرياً وتستيقظ عند المطابقة قربها (أو بعد 3 حركات). تقفز بين الأحجار بخطوات ووثبات مزدوجة، وتقفز جانباً لتتفادى ضرباتك. هجماتها بالتناوب: رمي صخرة تقيّد الأحجار، كرة طاقة زرقاء تخصم حركة، درع سحري يبعثر ألوان الأحجار حولها، وأعمدة حجرية. تتفادى ضرباتك إلا حين تتعب بعد الهجوم: طابق بجوارها لتصيبها، فتقفز إلى منصة أخرى. 3 إصابات تعيدها تمثالاً حجرياً وتمنحك +3 حركات. لا تكتمل المرحلة قبل هزيمتها": "She stands as a stone statue and awakens when you match near her (or after 3 moves). She hops between stones with steps and double leaps, and jumps aside to dodge your hits. Her attacks alternate: throwing a rock that chains stones, a blue energy ball that deducts a move, a magic shield that scrambles the colors of the stones around her, and stone columns. She dodges your hits except when she is tired after attacking: match next to her to hit her, and she jumps to another platform. 3 hits turn her back into a stone statue and give you +3 moves. The level isn't complete until she is defeated", "تقف ثابتة في خانتها وتهاجم كل 3 حركات. قبل الهجوم بحركة تلوّح بضماداتها وتظهر علامات حمراء على الأحجار المستهدفة، ثم تقيّد حتى 3 أحجار مجاورة فلا تتحرك. طابق بجوار الحجر المقيّد مرتين لتحريره. حرّر كل الأحجار المقيّدة فتختفي المومياء وتمنحك +3 حركات وقدرة نارية. لا تكتمل المرحلة قبل هزيمتها": "She stands still in her cell and attacks every 3 moves. One move before the attack she waves her bandages and red marks appear on the targeted stones, then she chains up to 3 adjacent stones so they can't move. Match next to a chained stone twice to free it. Free all the chained stones and the mummy disappears and gives you +3 moves and a fire power-up. The level isn't complete until she is defeated", "تكبير وتصغير": "Zoom in and out", "تكفيان. في الضريح أسدٌ لا ينام، حيِّه باحترام": "They are enough. In the tomb there is a lion that never sleeps; greet him with respect", "تلقائية حسب إمكانيات الجهاز": "Auto, based on device capability", "تلقائية حسب الهاتف": "Auto, based on the phone", "تلقائية – يختارها الجهاز": "Auto – chosen by the device", "تلميح": "Hint", "تم استلام الجائزة": "Prize claimed", "تم استلام حزمة البنّاء": "Builder pack claimed", "تم النسخ": "Copied", "تم بناء": "Built", "تم تحديث الأحجار": "Stones updated", "تم تخزين الحجر! ارتفع البناء": "Stone stored! The building rose", "تم رفع تقدّمك": "Your progress was uploaded", "تمت إضافة": "Added", "تمت استعادة تقدّمك من السحابة": "Your progress was restored from the cloud", "تمثال رودس": "Statue of Rhodes", "تمثال رودس العملاق": "The Colossus of Rhodes", "تمثال زيوس": "Statue of Zeus", "تمثال زيوس في أولمبيا": "Statue of Zeus at Olympia", "تمثال زيوس في أوليمبيا": "Statue of Zeus at Olympia", "تمنحك كرة نار تدمّر الصف والعمود": "Gives you a fireball that destroys the row and column", "تنين حدائق بابل": "Babylon Gardens Dragon", "تُبحر القافلة نحو أرض جديدة": "The caravan sails toward a new land", "تُستهلك الأدوات المشتراة تلقائياً قبل دفع العملات أثناء اللعب": "Purchased tools are used automatically before spending coins during play", "تُشرق الشمس على حجر بين حين وآخر وتحوّله إلى حجر سحري": "The sun occasionally shines on a stone and turns it into a magic stone", "تُنسب حدائق بابل إلى نبوخذ نصر الثاني، ولم يُعثر على دليل أثري مؤكد عليها حتى اليوم": "The Hanging Gardens are attributed to Nebuchadnezzar II, and no confirmed archaeological evidence of them has been found to this day", "ثامنة": "Eighth", "ثانية": "again", "ثري": "Rich", "جائزة": "Prize", "جائزة التحدّي": "Challenge prize", "جائزة الموسم": "Season prize", "جائزة اليوم السابع": "Day 7 prize", "جحيم النار": "Fire Inferno", "جدار بابل": "Babylon Wall", "جدار بابل: قطعة طوب أثرية ثابتة تحتل خانة واحدة. طابق الأحجار الملاصقة لها مرة واحدة لإزالتها": "Babylon Wall: a fixed archaeological brick occupying one cell. Match the stones adjacent to it once to remove it", "جذور متسلقة": "Climbing roots", "جرّب مجاناً": "Try free", "جرّة فرعونية": "Pharaonic jar", "جزيرة الأساطير": "Legends Island", "جزيرة سرّية": "Secret island", "جمع الحجارة": "Gathering stones", "جمع الحجارة ونقلها إلى المخزن": "Gathering stones and moving them to storage", "جمعت كل الأحجار المطلوبة": "You collected all the required stones", "جمعت كل الأحجار المطلوبة. النقاط": "You collected all the required stones. Points", "جودة الرسومات": "Graphics quality", "حارس أنوبيس": "Anubis Guard", "حارس الضريح": "Tomb Guardian", "حارس العجيبة": "Wonder Guardian", "حارس الهرم الحجري": "Stone Pyramid Guardian", "حارس ثابت في خانته يحمي 3 أحجار ملاصقة له بحاجز أزرق": "A guard fixed in its cell protects 3 adjacent stones with a blue barrier", "حارسة معبد أرتميس": "Guardian of the Temple of Artemis", "حجر الشمس": "Sun Stone", "حجر ذهبي": "Golden stone", "حجر عليه عدّاد تنازلي ينقص مع كل حركة. إن وصل الصفر خسرتَ حركة، فطابقه قبل ذلك": "A stone with a countdown that decreases with every move. If it reaches zero you lose a move, so match it before then", "حجر هرمي": "Pyramid stone", "حجر هرمي: عقبة حجرية ثابتة تحتل خانة واحدة. طابق الأحجار الملاصقة لها مرة واحدة لتحطيمها وفتح الخانة": "Pyramid stone: a fixed stone obstacle occupying one cell. Match adjacent stones once to smash it and open the cell", "حجراً": "stone", "حجرين": "2 stones", "حدائق بابل": "Gardens of Babylon", "حدائق بابل المعلقة": "Hanging Gardens of Babylon", "حدائقي ذبلت، وقلبي صار حجراً": "My gardens withered, and my heart turned to stone", "حديدي": "Iron", "حركات": "moves", "حركات إضافية": "Extra moves", "حركات وقدرة نارية": "moves and a fire power-up", "حركة": "move", "حزمة البنّاء": "Builder pack", "حسابك": "Your account", "حطّم أي حجر": "Smash any stone", "حطّم كل المربعات": "Smash all the squares", "حفظ سحابي: تسجيل الدخول": "Cloud save: sign in", "حقّق كومبو": "Get a combo", "حياة": "Life", "حياة إضافية": "Extra life", "حياتك ممتلئة": "Your lives are full", "حُفظت الصورة": "Image saved", "ختم واحد بقي، والليل طويل على البحّارة": "One seal remains, and the night is long for the sailors", "خذ الختم. الثاني عند أميرة في بابل، لكنها لم تعد كما كانت": "Take the seal. The second is with a princess in Babylon, but she is not what she used to be", "خذ هذه": "Take these", "خرافي": "Mythical", "خريطة المراحل": "Level map", "خلط": "Shuffle", "خلط الأحجار": "Shuffle stones", "خوذة رودس": "Helmet of Rhodes", "خوذة رودس: خوذة برونزية أثرية ثابتة في خانة واحدة. طابق الأحجار الملاصقة لها مرة واحدة لإزالتها": "Helmet of Rhodes: an ancient bronze helmet fixed in one cell. Match the adjacent stones once to remove it", "دخول": "Sign in", "درع الضريح": "Tomb Shield", "درع سحري": "Magic shield", "درع سحري! بعثرت ألوان": "Magic shield! Scrambled the colors of", "درعي لا يُخترق": "My shield cannot be pierced", "دفع الأسد": "Lion's push", "دفعت الأميرة": "The princess pushed", "دوامة سحرية": "Magic vortex", "رائع": "Great", "رخام مذهّب": "Gilded marble", "رصيدك": "Your balance", "رفع الجدران": "Raising the walls", "رفعت أعمدة": "raised columns", "رمح العملاق": "The Giant's Spear", "رمزي في العجائب": "My code in Wonders", "رمي صخرة": "Rock throw", "رودس: إيقاع بحري قوي ولحن بطولي": "Rhodes: a powerful naval rhythm and a heroic melody", "رُكّبت قطعة جديدة": "A new piece was installed", "زئير": "Roar", "زئير مدوٍّ! بعثر ألوان": "Thundering roar! Scrambled the colors of", "زئيري اختبار: هل تبني للذكرى أم للمجد؟": "My roar is a test: do you build for memory or for glory?", "زحف الرمال": "Creeping sands", "زحفت الرمال": "The sands crept", "زهرة ذهبية": "Golden flower", "زيوس: نغمات احتفالية قوية وطبول بطيئة": "Zeus: strong festive tones and slow drums", "ساعدني": "Help me", "سجّل الدخول لحفظ تقدّمك واستعادته على أي جهاز": "Sign in to save your progress and restore it on any device", "سحابة": "Cloud", "سحابة العاصفة": "Storm cloud", "سحابة غطّت ثلاثة أحجار": "A cloud covered three stones", "سس": "Hiss", "سسس": "Hisss", "سسسس": "Hissss", "سلسلة الأيام": "Day streak", "سلسلتك": "Your streak", "سنعيد الماء إلى المصاطب يا أميرة": "We will bring the water back to the terraces, princess", "سوق": "Market", "سوق الحجّاج": "Pilgrims' Market", "سيتم الرجوع إلى خريطة المراحل. يمكنك العودة لمرحلتك من زر «متابعة": "You will return to the level map. You can return to your level from the \"Continue", "سيتم الرجوع إلى خريطة المراحل. يمكنك العودة لمرحلتك من زر «متابعة»، لكن إن بدأت مرحلة أخرى فستخسر": "You will return to the level map. You can return to your level from the \"Continue\" button, but if you start another level you will lose", "سيحل هذا التقدم محل تقدمك الحالي. متابعة؟": "This progress will replace your current progress. Continue?", "سيد العجائب": "Master of Wonders", "سيُمحى كل تقدمك: المراحل والنجوم والعملات. هل أنت متأكد؟": "All your progress will be erased: levels, stars and coins. Are you sure?", "شارك اللعبة لتكسب قلباً مرة كل يوم": "Share the game to earn a heart once a day", "شارك صورة": "Share image", "شعلة المنارة": "Lighthouse Flame", "شيّد عجائب الدنيا حجرًا حجرًا": "Build the wonders of the world stone by stone", "صاحب النجوم: ٣ نجوم في 10 مراحل": "Star Holder: 3 stars in 10 levels", "صاعقة زيوس": "Zeus's Thunderbolt", "صاعقة متقاطعة": "Crossing thunderbolt", "صخرة جديدة": "New rock", "صخرة يجب إنزالها إلى الأسفل": "Rock that must be lowered", "صخور يجب إنزالها إلى الأسفل": "Rocks that must be lowered", "صندوق الأثر": "Relic chest", "صندوق الكنز": "Treasure chest", "صندوق مقفل": "Locked chest", "ضربة": "Hit", "ضربة أرضية": "Ground slam", "ضربة برق": "Lightning strike", "ضربة قاضية! سقط الزعيم": "Knockout! The boss has fallen", "ضربة واحدة": "1 hit", "ضربتان": "2 hits", "ضريح موسولوس": "Mausoleum of Mausolus", "طابق الأحجار لتقليل طاقة الزعيم": "Match stones to reduce the boss's health", "طابق الأحجار، وشيّد عجائب العالم القديم حجراً حجراً": "Match the stones, and build the wonders of the ancient world stone by stone", "طابق بجواره حينها لتصيبه، وفي غير ذلك يتفادى ضرباتك. 3 إصابات تهزمه وتمنحك +3 حركات. لا تكتمل المرحلة قبل هزيمته": "Match next to him at that moment to hit him; otherwise he dodges your hits. 3 hits defeat him and give you +3 moves. The level isn't complete until he is defeated", "طابق بجوارها مرتين": "Match next to her twice", "طبقة الحديد": "Iron layer", "طريقة الدخول غير مفعّلة في": "This sign-in method isn't enabled in", "عاد الضباب": "The fog returned", "عادت الأميرة تمثالاً حجرياً! +3 حركات": "The princess turned back into a stone statue! +3 moves", "عادت الخضرة": "The greenery returned", "عادت الكوبرا إلى قاعدتها": "The cobra returned to its base", "عاصفة الزهرة": "Flower Storm", "عاصفة نارية": "Fire Storm", "عجيبة جديدة": "New wonder", "عد إلى أول مراحل العجيبة": "Go back to the first levels of the wonder", "عرش زيوس": "Throne of Zeus", "عرش زيوس: قطعة أثرية ثابتة تحتل خانة واحدة. طابق الأحجار الملاصقة لها مرة واحدة لإزالتها": "Throne of Zeus: a fixed relic occupying one cell. Match adjacent stones once to remove it", "عقبات المرحلة": "Level obstacles", "عقبة أثرية": "Relic obstacle", "على وشك التحرر": "About to break free", "عمل رائع": "Great work", "عمل لا يُصدَّق": "Unbelievable work", "عملات": "Coins", "عملات غير كافية": "Not enough coins", "عملاق أوليمبيا": "Giant of Olympia", "عملاق أوليمبيا سمع باسمك": "The Giant of Olympia has heard your name", "عملاق رودس": "Giant of Rhodes", "عمود أرتميس": "Column of Artemis", "عمود أرتميس: قطعة عمود رخامي ثابتة في خانة واحدة. طابق الأحجار الملاصقة لها مرة واحدة لإسقاطها وإخلاء الخانة": "Column of Artemis: a fixed marble column piece in one cell. Match adjacent stones once to topple it and clear the cell", "عوائق أخرى قد تظهر على اللوحة": "Other obstacles that may appear on the board", "عُد غدًا لتحصل على": "Come back tomorrow to get", "غادرت المرحلة": "You left the level", "غبار الزمن": "Dust of Time", "غراااو": "Grrawr", "غررر": "Grrr", "غصن بابلي": "Babylonian Branch", "غلبتني": "You beat me", "غير متصل — اللعبة تعمل بدون إنترنت": "Offline — the game works without internet", "فرحة العيد": "Eid Joy", "فككت كل السلاسل": "You broke all the chains", "فكّ السلاسل": "Breaking the chains", "فلترتفع الأعمدة": "Let the columns rise", "فلتصعد الصخور": "Let the rocks ascend", "فهمت، ابدأ اللعب": "Got it, start playing", "في": "in", "في أفسس نبني معبد أرتميس بأعمدته الرخامية": "At Ephesus we build the Temple of Artemis with its marble columns", "في أوليمبيا ننحت زيوس من العاج والذهب. اجمع الأحجار المطلوبة بسرعة وأتقن الكومبو": "At Olympia we sculpt Zeus from ivory and gold. Collect the required stones quickly and master the combo", "في بابل أمر نبوخذ نصر ببناء حدائق على مصاطب عالية. حطّم مربعات اللوحة لتصعد الأحجار": "In Babylon Nebuchadnezzar ordered gardens built on high terraces. Smash the board's squares so the stones rise", "في حالة الهجوم تضرب كل 3 حركات: تخصم حركة وتجمّد حجراً ملاصقاً لها": "In attack mode it strikes every 3 moves: deducts a move and freezes an adjacent stone", "في رودس نقيم التمثال العملاق للشمس. اقتربت النهاية، فركّز وتابع": "At Rhodes we erect the giant statue of the sun. The end is near, so focus and keep going", "في هاليكارناسوس نبني ضريحاً يُعدّ من العجائب. كل حركة أثمن من الذهب فاستعمل الأدوات بحكمة": "At Halicarnassus we build a tomb counted among the wonders. Every move is worth more than gold, so use your tools wisely", "في هذه المرحلة أحجار مقيّدة بسلاسل لا تتحرك: طابق جيرانها لفكّها، والمزدوجة": "In this level there are stones bound with chains that can't move: match their neighbors to free them, and the double ones", "فُتحت بوابة بابل! +3 حركات": "The Gate of Babylon opened! +3 moves", "فُتحت جزيرة الأساطير السرّية": "The secret Legends Island opened", "قطعة أثرية ثابتة لا يمكن تبديلها ولا تُزال بالمطابقة. طابق الأحجار التي تحتها في نفس العمود لتنزل خانةً بعد خانة حتى تصل إلى أسفل اللوحة. لا تكتمل المرحلة قبل إنزالها": "A fixed relic that can't be swapped and isn't removed by matching. Match the stones beneath it in the same column so it descends cell by cell until it reaches the bottom of the board. The level isn't complete until it is lowered", "قطعة أثرية يجب إنزالها إلى الأسفل": "A relic that must be lowered", "قطعة العجيبة الأثرية تظهر في المرحلة السابعة فقط؛ اجعلها تسقط إلى أسفل اللوحة بإزالة الأحجار الموجودة تحتها": "The wonder's relic piece appears only in the seventh level; make it fall to the bottom of the board by removing the stones beneath it", "قفز الأسد جانباً": "The lion jumped aside", "قفزت الأميرة إلى منصة أخرى": "The princess jumped to another platform", "قفزت الأميرة جانباً": "The princess jumped aside", "قلب": "Heart", "قلب جديد بعد": "New heart in", "قلوب": "Hearts", "قيّدت الصخرة": "The rock chained", "قيّدت المخالب": "The claws chained", "قيّدت المومياء": "The mummy chained", "كاهن المعبد": "Temple Priest", "كاهن المعبد — زعيم العجيبة": "Temple Priest — the wonder's boss", "كثبان رملية تزحف فتغطي خانة جديدة كل 3 حركات، والخانة المغطاة لا ينكسر مربعها. أزل الكثيب بمطابقة واحدة بجواره": "Sand dunes creep and cover a new cell every 3 moves, and a covered cell's square can't be broken. Remove the dune with one match beside it", "كذبَ عليّ. أسرع إلى الإسكندرية قبل أن يبلغها": "He lied to me. Hurry to Alexandria before he reaches it", "كرة البرق": "Lightning Ball", "كرة النار": "Fireball", "كرة برق تدمّر الصف كاملاً": "A lightning ball that destroys the entire row", "كرة طاقة": "Energy ball", "كرة طاقة زرقاء": "Blue energy ball", "كرة نار تدمّر الصف والعمود": "A fireball that destroys the row and column", "كريستال متلألئ": "Sparkling crystal", "كسرت كل المربعات": "You broke all the squares", "كل 4 حركات بلا كومبو تكلّفك حركة إضافية، فاصنع كومبو": "Every 4 moves without a combo costs you an extra move, so make a combo", "كل 4 حركات بلا كومبو تكلّفك حركة إضافية؛ حاول صنع مطابقات متتالية": "Every 4 moves without a combo costs you an extra move; try to make consecutive matches", "كل بضع حركات تغطي سحابة ثلاثة أحجار لمدة 3 حركات فتخفيها. تذكّر أماكنها وخطّط لحركتك قبل أن تحجبها": "Every few moves a cloud covers three stones for 3 moves, hiding them. Remember their places and plan your move before they are hidden", "كل بضع حركات يتحوّل حجر إلى حجر ذهبي": "Every few moves a stone turns into a golden stone", "كل من وعدني رحل. أرني أنك لن ترحل": "Everyone who promised me left. Show me you won't leave", "كلمة المرور": "Password", "كلمة المرور قصيرة (6 أحرف على الأقل": "Password is too short (at least 6 characters", "كوبرا ذهبية ثابتة في خانتها لا تتحرك ولا تُبدَّل، والأحجار تسقط من حولها دون أن تتجاوزها. طابق بجوارها 3 مرات: نشطة": "A golden cobra fixed in its cell that can't move or be swapped, and stones fall around it without passing it. Match beside it 3 times: active", "كوبرا فرعونية": "Pharaonic cobra", "كومبو": "Combo", "كيف تلعب؟": "How to play?", "لإعادة قفل المراحل": "to re-lock the levels", "لا": "No", "لا تكتمل المرحلة قبل إزالة كل الحراس": "The level isn't complete until all guards are removed", "لا يمكن تحريكها ولا تُزال بالمطابقة. اضربه 3 مرات بمطابقة بجانبه أو مطابقة تشمل حجراً محمياً": "They can't be moved and aren't removed by matching. Hit it 3 times with a match beside it or a match that includes a protected stone", "لا يوجد اتصال بالإنترنت": "No internet connection", "لتربح حياة": "to win a life", "لتفتحه": "to open it", "لحظة": "One moment", "لديك مرحلة غير منتهية": "You have an unfinished level", "لفتحه": "to unlock it", "لفتحها": "to unlock it", "للذكرى إذن. الختم لك": "For memory, then. The seal is yours", "لن تصيبني": "You won't hit me", "لن تمرّ": "You shall not pass", "لن تهزمني": "You won't defeat me", "ليالي رمضان": "Ramadan Nights", "ليست النهاية": "Not the end", "ما شاء الله عليك": "Masha'Allah", "متابعة": "Continue", "متدرّب": "Apprentice", "متصل": "Online", "متوسطة": "Medium", "متوسطة – توازن بين الشكل والسلاسة": "Medium – a balance between look and smoothness", "متوسطة – متوازنة": "Medium – balanced", "محاولات كثيرة، انتظر قليلًا ثم أعد المحاولة": "Too many attempts, wait a moment then try again", "مخزونك": "Your inventory", "مخزونك ممتلئ": "Your inventory is full", "مخطط المعمار الأول ممزّق إلى سبعة أختام. أولها هنا، تحت رمال الجيزة": "The first architect's blueprint is torn into seven seals. The first is here, beneath the sands of Giza", "مدينتي": "My city", "مدينتي القديمة": "My ancient city", "مدينتي ومتحفي": "My city and museum", "مذهل": "Amazing", "مربع واحد": "One square", "مربعات": "Squares", "مربعات حديدية تحت بعض الأحجار. كل مربع حديدي يحتاج مطابقتين في خانته: الأولى تكسر الحديد والثانية تحطّم المربع. المعززات تحطّمه فوراً": "Iron squares under some stones. Each iron square needs two matches in its cell: the first breaks the iron and the second smashes the square. Boosters smash it instantly", "مربعات متبقية": "Squares remaining", "مربعان": "Two squares", "مربعاً": "squares", "مرتفعة": "High", "مرتفعة – جميع المؤثرات": "High – all effects", "مرتفعة – كل المؤثرات": "High – all effects", "مرحباً بعودتك": "Welcome back", "مرحلة": "Level", "مرحلة الأغلال": "Shackles level", "مرحلة الاكتمال: تُتمّ بها بناء العجيبة": "Completion level: you finish building the wonder with it", "مرحلة الزعيم": "Boss level", "مرحلة لإكمال المدينة": "levels to complete the city", "مزامنة الآن": "Sync now", "مساعدة مجانية: مطرقة و +5 حركات": "Free help: a hammer and +5 moves", "مطابقة 4 أحجار تصنع قدرة برق، و5 تصنع كرة نار": "Matching 4 stones makes a lightning power-up, and 5 make a fireball", "مطابقة 4 أحجار متشابهة تمنحك كرة برق تدمّر صفاً كاملاً": "Matching 4 identical stones gives you a lightning ball that destroys an entire row", "مطابقة 5 أحجار على شكل خط أو": "Matching 5 stones in a line or", "مطرقة": "Hammer", "معبد أرتميس": "Temple of Artemis", "معبد أرتميس في أفسس": "Temple of Artemis at Ephesus", "معماري: 3 عجائب": "Architect: 3 wonders", "مغلقة": "Locked", "مقفلة": "Locked", "مكافأة هزيمة الزعيم": "Boss defeat reward", "ملء القلوب": "Refill hearts", "ملك الكومبو": "Combo King", "ممتاز": "Excellent", "ممتاز، واصل": "Excellent, keep going", "من": "of", "من 7 تحدّيات": "of 7 challenges", "من 7 قطع": "of 7 pieces", "من 7 مراحل": "of 7 levels", "من أدواتك": "from your tools", "من أيقظني؟": "Who woke me?", "من الأحجار": "of the stones", "من المحاولات": "of the attempts", "من حركاتك": "moves", "من كل حجر مطلوب قبل نفاد الحركات": "of each required stone before you run out of moves", "من كل حجر مطلوب. الصعوبة أعلى من التحدّيات العادية": "of each required stone. Difficulty is higher than normal challenges", "من يوقظ رمالي؟": "Who wakes my sands?", "منارة الإسكندرية": "Lighthouse of Alexandria", "منارة الإسكندرية: مجسم حجري أثري ثابت في خانة واحدة. طابق الأحجار الملاصقة لها مرة واحدة لإزالته وفتح الخانة": "Lighthouse of Alexandria: a fixed archaeological model in one cell. Match adjacent stones once to remove it and open the cell", "منارة الإسكندرية: موجات متدفقة وجرس بعيد وناي": "Lighthouse of Alexandria: flowing waves, a distant bell and a flute", "منخفضة": "Low", "منخفضة – للأجهزة الضعيفة": "Low – for weak devices", "منخفضة – مؤثرات أقل وأداء أخف": "Low – fewer effects and lighter performance", "مهرجان": "Festival", "موج البحر": "Sea Wave", "موجة": "Wave", "موجة الطاقة": "Energy Wave", "موجة جديدة غمرت صفاً": "A new wave flooded a row", "موجة طاقة": "Energy wave", "موجة من ميناء الإسكندرية تغمر صفاً من الأحجار فتجمّدها فلا يمكن تبديلها. تنحسر بعد 3 حركات، أو أزل الماء فوراً بمطابقة تمرّ بالخانة. وكل 3 حركات تأتي موجة جديدة": "A wave from Alexandria's harbor floods a row of stones and freezes them so they can't be swapped. It recedes after 3 moves, or clear the water immediately with a match passing through the cell. A new wave comes every 3 moves", "موسولوس: رثائي بطيء، رنين عميق وجرس": "Mausolus: a slow elegy, deep ringing and a bell", "مومياء حبيسة": "Trapped mummy", "مومياء ملفوفة بالأربطة تحتل خانة ولا يمكن تبديلها، وتسقط مع الأحجار. طابق بجوارها 3 مرات: الأولى تفك بعض الأربطة، والثانية تحرّر يديها، والثالثة تحرّرها فتقفز فرحاً وتمنحك مكافأة +2 حركة. المعززات التي تصيبها تفك ربطة أيضاً. لا تكتمل المرحلة قبل تحرير كل المومياوات": "A mummy wrapped in bandages occupies a cell and can't be swapped, and falls with the stones. Match next to her 3 times: the first loosens some bandages, the second frees her hands, and the third frees her and she jumps for joy and gives you a +2 move bonus. Boosters that hit her also loosen a bandage. The level isn't complete until all mummies are freed", "ميزة إضافية في هذه العجيبة": "Extra feature in this wonder", "ميناء": "Harbor", "نافورة": "Fountain", "نبتة تلتف على حجر فتثبّته فلا يمكن تبديله، وتنتشر كل 3 حركات إلى حجر مجاور. اقطعها بمطابقة الحجر الملتف بها قبل أن تتمدد": "A plant wraps around a stone and pins it so it can't be swapped, and spreads every 3 moves to an adjacent stone. Cut it by matching the stone it wraps before it spreads", "نجحت، تابع": "You did it, continue", "نجوم في": "stars in", "نحت فيدياس تمثال زيوس في أوليمبيا من العاج والذهب، وبلغ ارتفاعه نحو 12 متراً": "Phidias carved the statue of Zeus at Olympia from ivory and gold, and it stood about 12 meters tall", "نخيل": "Palms", "نسخ": "Copy", "نسيت كلمة المرور؟": "Forgot your password?", "نشطة": "active", "نصب الأعمدة": "Erecting the columns", "نعم، اخرج": "Yes, leave", "نفدت الحركات": "Out of moves", "نفدت الحركات. بقي لك": "Out of moves. You have left", "نقش موسولوس": "Mausolus Relief", "نقش موسولوس: لوح رخامي منحوت ثابت في خانة واحدة. طابق الأحجار الملاصقة له مرة واحدة لتحطيمه": "Mausolus Relief: a fixed carved marble slab in one cell. Match adjacent stones once to smash it", "نقطة هذا الأسبوع": "This week's points", "نلت الجائزة": "You won the prize", "نَفَس النار": "Fire Breath", "ها ها": "Ha ha", "ها ها! جئتَ تبني معبدي؟ أنا من يقرّر أيّ حجر يتحرك": "Ha ha! You came to build my temple? I decide which stone moves", "هات الختمين، وإلا قيّدتُ لوحتك بالحديد": "Bring me the two seals, or I'll shackle your board in iron", "هجوم": "Attack", "هجوم الكوبرا": "Cobra attack", "هجوم، ثم تعود إلى قاعدتها وتختفي": "attack, then it returns to its base and vanishes", "هجومه بعد": "Attack in", "هدف جديد": "New goal", "هديتك اليومية": "Your daily gift", "هذا البريد مسجَّل مسبقًا، جرّب «دخول": "This email is already registered, try \"Sign in", "هذا الحجر يحرسه أنوبيس! اكسر درعه أولاً": "This stone is guarded by Anubis! Break his shield first", "هذا رمزك أنت": "This is your own code", "هذه آخر العجائب: منارة الإسكندرية. أنهِها لتكتمل مدينتك كلها": "This is the last wonder: the Lighthouse of Alexandria. Finish it to complete your whole city", "هذه المرحلة لها هدف محدد أعلى اللوحة: كوّن مطابقات من الأشكال المطلوبة بالعدد المذكور حتى تكتمل المرحلة": "This level has a specific goal at the top of the board: make matches of the required shapes in the stated number until the level is complete", "هزمت كاهن المعبد": "You defeated the Temple Priest", "هل تستطيع اللحاق بي؟": "Can you catch me?", "همممم": "Hmmm", "هنا يرقد ملك. اخفض صوتك ومعولك": "Here lies a king. Lower your voice and your pickaxe", "هه هه": "Heh heh", "ههه": "Hehe", "هيا": "Come on", "هيكل أرتميس": "Temple of Artemis", "هيكل أرتميس في أفسس": "Temple of Artemis at Ephesus", "هُزمت المومياء": "The mummy was defeated", "و": "and", "وأداة من كل نوع": "and one tool of each kind", "وأعد المحاولة": "and try again", "واصل البناء لفتح العجيبة التالية. بقي": "Keep building to unlock the next wonder. Left:", "واصل، أنت تتحسّن": "Keep going, you're improving", "وتجمّد حجر": "and froze a stone", "وتضيع حركاتك في المرحلة الحالية": "and your moves in the current level are lost", "وتقيّدت أحجار": "and stones were chained", "وثبة مزدوجة": "Double leap", "وثبة مزدوجة بين الأحجار": "Double leap between stones", "وحش المنارة": "Lighthouse Monster", "وحش منارة الإسكندرية": "Monster of the Lighthouse of Alexandria", "وداعاً،": "Farewell,", "وسدّت عموداً أمامها": "and blocked a column in front of her", "وصل الأثر إلى أسفل اللوحة": "The relic reached the bottom of the board", "وصلت الأحجار! يتواصل البناء": "The stones arrived! Construction continues", "وصلت الصخرة": "The rock arrived", "وضع الأساس": "Laying the foundation", "وضع التجربة: اجعلها": "Test mode: make it", "وضع الحراسة": "Guard mode", "وضع الدفاع": "Defense mode", "وضع الدفاع (الدرع يمتص الضربة": "Defense mode (the shield absorbs the blow", "وضع القصة": "Story mode", "وعدتُ أنا. احذر كاهن أفسس، فهو يريد الأختام لنفسه": "I promised. Beware the priest of Ephesus, he wants the seals for himself", "وقيّد حجراً أمامه": "and chained a stone in front of it", "يا للأسف": "What a pity", "يتجوّل بحرية داخل اللوحة، وكل 3 حركات يضرب خانة فيغطيها بطبقة حديد. طابق في الخانة مرتين لإزالتها: الأولى تكسر الحديد والثانية تحطّم المربع. المعززات تحطّمها فوراً. لا يضع الحديد في الخانة نفسها مرتين. بعد كل تعويذة يُنهك حركتين": "He roams freely inside the board, and every 3 moves strikes a cell and covers it with a layer of iron. Match in the cell twice to remove it: the first breaks the iron and the second smashes the square. Boosters smash it instantly. He never puts iron in the same cell twice. After each spell he is exhausted for two moves", "يحتاج مطابقتين": "Needs two matches", "يداك صغيرتان. أثبت أنهما تكفيان": "Your hands are small. Prove they are enough", "يضرب البرق حجراً كل بضع حركات فيمنحك قدرة صاعقة جاهزة": "Lightning strikes a stone every few moves, giving you a ready thunderbolt power-up", "يظهر برق على حجر ويمنحك قدرة صاعقة جاهزة؛ استخدمها لمسح صف كامل": "Lightning appears on a stone and gives you a ready thunderbolt power-up; use it to clear a whole row", "يقف تمثالاً حجرياً ويستيقظ عند المطابقة قربه (أو بعد 3 حركات). يتمشّى أفقياً بين الخانات ويطاردك بخطوات ووثبات مزدوجة، ويقفز جانباً ليتفادى ضرباتك. هجماته بالتناوب: انقضاض بالمخالب، موجة طاقة زرقاء، زئير يغيّر ألوان الأحجار حوله، واندفاع يدفع الأحجار ويقيّدها. يتفادى ضرباتك إلا حين يتعب بعد الهجوم: طابق بجواره لتصيب صدره. 3 إصابات تحوّله حجراً وتفتح بوابة بابل": "He stands as a stone statue and awakens when you match near him (or after 3 moves). He strolls horizontally between cells and chases you with steps and double leaps, and jumps aside to dodge your hits. His attacks alternate: a claw pounce, a blue energy wave, a roar that changes the colors of the stones around him, and a charge that pushes the stones and chains them. He dodges your hits except when he is tired after attacking: match next to him to hit his chest. 3 hits turn him to stone and open the Gate of Babylon", "يمكنك كسب قلب بالدعوة مرة كل يوم": "You can earn a heart by inviting once a day", "يمنحك نقاطاً مضاعفة": "Gives you double points", "ينقصك": "You need", "يوجد تحديث جديد — اضغط هنا لإعادة التحميل": "A new update is available — tap here to reload", "يوم": "Day", "يوم — لا تقطعها": "day — don't break it", "يُفك بمطابقته مع جيرانه). المعززات التي تصيبها تُحتسب ضربة أيضاً. لا تكتمل المرحلة قبل إزالة كل الكوبرات": "is freed by matching with its neighbors). Boosters that hit it also count as a hit. The level isn't complete until all cobras are removed", "٤ من كل أداة: مطرقة": "4 of each tool: Hammer", "٤٩ مرحلة": "49 levels", "٧ عجائب": "7 wonders"};
+var LSK="wrlang",AR=/[ء-ي]/,L="\\u0621-\\u065F\\u0670-\\u06D3";
+function rd(){try{return localStorage.getItem(LSK)}catch(e){return null}}
+function wr(v){try{localStorage.setItem(LSK,v)}catch(e){}}
+var lang=rd();if(lang!=="ar"&&lang!=="en")lang="ar";
+var nconfirm=window.confirm?window.confirm.bind(window):null;
+var de=document.documentElement;
+de.setAttribute("data-lang",lang);
+if(lang==="en"){de.setAttribute("lang","en");de.setAttribute("dir","ltr")}
+window.__lang=lang;
+
+var keys=Object.keys(D).sort(function(a,b){return b.length-a.length});
+function esc(s){return s.replace(/[.*+?^${}()|[\]\\\/]/g,"\\$&")}
+var RX=new RegExp("(^|[^"+L+"])("+keys.map(esc).join("|")+")(?![" + L + "])","g");
+var cache=Object.create(null),cn=0;
+function tx(s){
+  var c=cache[s];if(c!==undefined)return c;
+  var r=s.replace(RX,function(m,p,k){return p+D[k]});
+  r=r.replace(/\bWonders\s+[7٧](?![0-9])/g,"7 Wonders");
+  r=r.replace(/[٠-٩]/g,function(d){return String(d.charCodeAt(0)-1632)}).replace(/،/g,",").replace(/؟/g,"?").replace(/؛/g,";");
+  if(cn>4000){cache=Object.create(null);cn=0}
+  cache[s]=r;cn++;return r}
+function T(s){return(lang==="en"&&typeof s==="string"&&AR.test(s))?tx(s):s}
+window.__t=T;
+/* نطق عبارات الكومبو والزعماء بصوت رجالي (أفضل صوت ذكوري متاح في الجهاز) */
+var VO=[];function loadV(){try{VO=speechSynthesis.getVoices()||[]}catch(e){}}
+try{loadV();if(window.speechSynthesis)speechSynthesis.addEventListener("voiceschanged",loadV)}catch(e){}
+var MALE=/\b(male|man)\b|daniel|david|george|mark|james|guy|alex|fred|aaron|arthur|rishi|ravi|thomas|oliver|majed|maged|tarik|tarek|naayf|hamed|shakir|omar|fahed|abdullah/i;
+var FEM=/female|woman|zira|hoda|samantha|susan|hazel|karen|moira|tessa|victoria|zeina|laila|salma|amira|mariam|sara|nora|helena|catherine|linda|kate|fiona|ava|allison/i;
+function pickVoice(pre){
+  var c=VO.filter(function(v){return (v.lang||"").toLowerCase().indexOf(pre)===0});
+  if(!c.length)return null;
+  var m=c.filter(function(v){return MALE.test(v.name)&&!FEM.test(v.name)});
+  var n=c.filter(function(v){return !FEM.test(v.name)});
+  var pool=m.length?m:n.length?n:c;
+  pool.sort(function(a,b){return (b.localService?0:1)-(a.localService?0:1)||(/google|natural|online/i.test(b.name)?1:0)-(/google|natural|online/i.test(a.name)?1:0)});
+  return {v:pool[0],male:m.length>0}}
+window.__speak=function(t,o){try{
+  o=o||{};
+  if(!window.speechSynthesis||typeof SpeechSynthesisUtterance==="undefined")return;
+  if(typeof mute!=="undefined"&&mute)return;
+  var vol=1;try{vol=VOL.s}catch(e){}if(!(vol>0))return;
+  var txt=String(T(t)).replace(/[!！…ـ]/g,"").trim();if(!txt)return;
+  var u=new SpeechSynthesisUtterance(txt),pre=lang==="en"?"en":"ar";
+  var pv=pickVoice(pre);if(!VO.length)loadV();
+  u.lang=lang==="en"?"en-US":"ar-SA";if(pv)u.voice=pv.v,u.lang=pv.v.lang;
+  var n=o.n||2,deep=pv&&pv.male?0:.12;
+  u.pitch=Math.max(.1,(o.boss?.55:.9-.04*Math.min(n,6))-deep);
+  u.rate=o.boss?.85:Math.min(1.25,.95+.05*n);
+  u.volume=Math.min(1,vol*(.8+.04*Math.min(n,5)));
+  speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+
+var ATTRS=["title","aria-label","placeholder","alt","content","data-l"];
+var SKIPE=/^(SCRIPT|STYLE|TEXTAREA|NOSCRIPT)$/;
+function fixText(n){
+  var p=n.parentNode;if(!p||SKIPE.test(p.nodeName))return;
+  var v=n.nodeValue;if(!AR.test(v))return;
+  var e=tx(v);if(e!==v)n.nodeValue=e}
+function fixAttr(el,a){
+  var v=el.getAttribute(a);if(!v||!AR.test(v))return;
+  if(a==="content"&&!(el.nodeName==="META"&&el.getAttribute("name")==="description"))return;
+  var e=tx(v);if(e!==v)el.setAttribute(a,e)}
+function fixAttrs(el){for(var i=0;i<ATTRS.length;i++)if(el.hasAttribute(ATTRS[i]))fixAttr(el,ATTRS[i])}
+function walk(n){
+  if(n.nodeType===3){fixText(n);return}
+  if(n.nodeType!==1||SKIPE.test(n.nodeName))return;
+  fixAttrs(n);
+  var tw=document.createTreeWalker(n,5,{acceptNode:function(x){return x.nodeType===1&&SKIPE.test(x.nodeName)?2:1}});
+  var x;while((x=tw.nextNode())){if(x.nodeType===3)fixText(x);else fixAttrs(x)}}
+
+if(lang==="en"){
+  new MutationObserver(function(ms){
+    for(var i=0;i<ms.length;i++){var m=ms[i];
+      if(m.type==="childList"){for(var j=0;j<m.addedNodes.length;j++)walk(m.addedNodes[j])}
+      else if(m.type==="characterData")fixText(m.target);
+      else if(m.type==="attributes")fixAttr(m.target,m.attributeName)}
+  }).observe(document,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTRS});
+  document.addEventListener("DOMContentLoaded",function(){walk(document.documentElement)});
+
+  /* نوافذ المتصفح والمشاركة والنسخ ورسم الصور */
+  ["alert","confirm"].forEach(function(k){var f=window[k];if(f)window[k]=function(m){return f.call(window,T(m))}});
+  var pr=window.prompt;if(pr)window.prompt=function(m,d){return pr.call(window,T(m),T(d))};
+  try{var sh=Navigator.prototype.share;if(sh)Navigator.prototype.share=function(o){if(o&&typeof o==="object"){o=Object.assign({},o);if(o.title)o.title=T(o.title);if(o.text)o.text=T(o.text)}return sh.call(this,o)}}catch(e){}
+  try{var cw=Clipboard.prototype.writeText;if(cw)Clipboard.prototype.writeText=function(t){return cw.call(this,T(t))}}catch(e){}
+  try{["fillText","strokeText"].forEach(function(k){var f=CanvasRenderingContext2D.prototype[k];
+    CanvasRenderingContext2D.prototype[k]=function(t){var a=arguments;if(typeof t==="string"&&AR.test(t)){a=Array.prototype.slice.call(arguments);a[0]=tx(t);try{this.direction="ltr"}catch(e){}}return f.apply(this,a)}})}catch(e){}
+}
+
+/* زر التبديل */
+function inLevel(){try{return typeof P!=="undefined"&&!!P&&typeof over!=="undefined"&&!over}catch(e){return false}}
+function setLang(l){
+  if(inLevel()&&nconfirm&&!nconfirm("Changing the language restarts the game and your current level will be lost. Continue?\nتغيير اللغة يعيد تشغيل اللعبة وتضيع المرحلة الحالية. متابعة؟"))return;
+  wr(l);location.reload()}
+function label(){return lang==="en"?"🌐 العربية":"🌐 English"}
+function other(){return lang==="en"?"ar":"en"}
+function mount(){
+  var sp=document.getElementById("splash");
+  if(sp&&!document.getElementById("langSw")){
+    var d=document.createElement("div");d.id="langSw";d.setAttribute("role","button");d.tabIndex=0;
+    d.setAttribute("aria-label","Language / اللغة");d.textContent=label();
+    d.onclick=function(e){e.stopPropagation();setLang(other())};
+    d.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();setLang(other())}};
+    sp.appendChild(d)}
+  var mn=document.getElementById("mn"),sub=mn&&mn.querySelector(".mn-sub");
+  if(sub&&!document.getElementById("langMn")){
+    var b=document.createElement("button");b.type="button";b.id="langMn";b.className="mb";b.textContent=label();
+    b.setAttribute("aria-label","Language / اللغة");
+    b.onclick=function(){setLang(other())};
+    sub.after(b)}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount);else mount();
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no, interactive-widget=resizes-content">
 <meta name="theme-color" content="#14243b">
 <meta name="description" content="العجائب 7 — مغامرة مطابقة الأحجار وبناء عجائب العالم القديم في أجواء حضارية تاريخية.">
@@ -1526,23 +1651,26 @@ function renderDaily(){
   const gb=$("dlGift");if(gb)gb.onclick=claim;
   $("dlChal").onclick=()=>{if(go("quest")!==false)daily=true};
 }
+function stageDone(i){try{return !!JSON.parse(ls("wrst")||"{}")[i]}catch(e){return false}}
+function wonderDone(w){let n=0;for(let i=w*7;i<w*7+7;i++)if(stageDone(i))n++;return n}
+function nextStage(w){for(let i=w*7;i<w*7+7;i++)if(!stageDone(i))return i;return w*7+6}
 function menuExtra(){
   renderDaily();
   let savedStars={};try{savedStars=JSON.parse(ls("wrst")||"{}")}catch(e){}const totalStars=Object.values(savedStars).reduce((a,b)=>a+(+b||0),0),best=+ls("wrbest")||0;
   $("stats").innerHTML=`🪙 الرصيد: <b>${coins}</b> &nbsp; ⭐ النجوم: <b>${totalStars}</b><br>🏅 أفضل نقاط: <b>${best}</b> &nbsp; 🧱 المراحل المفتوحة: <b>${Math.min(49,maxL+1)}</b>`;
-  $("city").innerHTML="<small>مدينتي</small>"+WS.map((x,w)=>{const p=Math.max(0,Math.min(1,(maxL-w*7)/7)),v='viewBox="0 -8 200 138" preserveAspectRatio="xMidYMax meet"';return `<div class="cw"><svg class="g" ${v}>${x}</svg><svg ${v} style="clip-path:inset(${(1-p)*100}% 0 0 0)">${x}</svg></div>`}).join("");
+  $("city").innerHTML="<small>مدينتي</small>"+WS.map((x,w)=>{const p=Math.max(0,Math.min(1,wonderDone(w)/7)),v='viewBox="0 -8 200 138" preserveAspectRatio="xMidYMax meet"';return `<div class="cw"><svg class="g" ${v}>${x}</svg><svg ${v} style="clip-path:inset(${(1-p)*100}% 0 0 0)">${x}</svg></div>`}).join("");
   $("ach").innerHTML=ACH.map(a=>`<div class="ac${AK[a[0]]?" on":""}">${AK[a[0]]?"🏆":"🔒"} <b>${a[1]}</b> <small>${a[2]}</small></div>`).join("")}
 function renderCity(){
-  const completed=Math.max(0,Math.min(49,maxL));
-  const finished=WN.reduce((n,_,w)=>n+(completed>=(w+1)*7?1:0),0);
+  const completed=[0,1,2,3,4,5,6].reduce((a,w)=>a+wonderDone(w),0);
+  const finished=WN.reduce((n,_,w)=>n+(wonderDone(w)===7?1:0),0);
   const pct=Math.round(completed/49*100);
   $("citySummary").innerHTML=`<span>🏛️ العجائب المكتملة: <b>${finished}/7</b></span><span>🧱 المراحل: <b>${completed}/49</b></span><span>✨ تطور المدينة: <b>${pct}%</b></span>`;
   $("cityGrid").innerHTML=WN.map((item,w)=>{
-    const progress=Math.max(0,Math.min(1,(completed-w*7)/7));
-    const unlocked=completed>=w*7;
+    const progress=Math.max(0,Math.min(1,wonderDone(w)/7));
+    const unlocked=maxL>=w*7;
     const done=progress>=1;
     const remain=(1-progress)*100;
-    const next=done?7:Math.max(1,Math.min(7,completed-w*7+1));
+    const next=nextStage(w)-w*7+1;
     const label=done?"اكتملت العجيبة":unlocked?`المرحلة ${next} من 7`:"مقفلة";
     return `<button class="city-card" data-city-w="${w}" ${unlocked?"":"disabled"} aria-label="${item[0]}، ${label}">
       <span class="city-lock">${done?"🏆":unlocked?"🔨":"🔒"}</span>
@@ -1816,6 +1944,7 @@ function init(){
   {const same=window.__sLvl===lvl&&window.__sMode===mode,next=window.__won&&window.__sMode===mode&&lvl===window.__sLvl+1;
    if(same)score=window.__sBase||0;else if(!next)score=0;
    window.__sBase=score;window.__sLvl=lvl;window.__sMode=mode;window.__won=false}
+  if(hm){if(hmInv){INV.h++;saveInv()}else addCoins(PUC.h);hm=false;hmInv=false}
   puCnt=0;pendBonus=false;cancelStoneDeliveries();
   if(attempted&&!over){lives--;endAttempt();setTimeout(()=>toast("−1 ❤️ غادرت المرحلة"),950)}
   attempted=false;ls("wrip","0");
@@ -1879,7 +2008,7 @@ function paint(){
   const w=Math.floor(lvl/7),s=lvl%7,p=broken/total;
   $("wn").textContent=mode==="quest"?"تجميع الأحجار":WN[w][0];$("ic").textContent=WN[w][1];$("ic").style.filter=`grayscale(${1-p}) brightness(${.55+.45*p})`;
   paintBuild();$("st").textContent=mode==="quest"?"تحدّي الأحجار":`المرحلة ${s+1} من 7`;$("pb").style.width=(p*100)+"%";$("goal").innerHTML=mode==="quest"?"🎯 اجمع الأحجار المطلوبة":obj==1?"🎯 اجمع: "+goals.map((g,i)=>`<span>${GEM[g.t]}</span><b>${Math.max(0,g.n-qc[i])}</b>`).join(" "):bossActive?"🎯 أسقط طاقة الزعيم":obj==2?"🎯 فكّ السلاسل ⛓️ <b>"+Math.max(0,chT-fr)+"</b>":"🎯 حطّم كل المربعات";if(mode!=="quest")$("goal").innerHTML+=got?" · 🪨 ✓":" · 🪨 أنزل الصخرة ⬇";$("bd").classList.toggle("hm",hm);
-  $("th").style.height=(time/tmax*100)+"%";$("thm").classList.toggle("low",time/tmax<.15);
+  $("th").style.height=Math.min(100,time/tmax*100)+"%";$("thm").classList.toggle("low",time/tmax<.15);
   $("sc").textContent="النقاط: "+score+"  🪙"+coins;$("lv").textContent=mode==="story"?"❤️".repeat(lives):"∞";$("tm").textContent=Math.max(0,time)+" حركة";
 }
 function runs(){
@@ -2009,7 +2138,7 @@ async function resolve(swapPos,forced){
         if(hit&&h.length+v.length-1>=5){const pos=(swapPos&&[...h,...v].find(([r,c])=>swapPos.some(p=>p[0]==r&&p[1]==c)))||hit;sp.push([pos,5])}}
       sp.sort((a,b)=>a[1]-b[1])}
     swapPos=null;expand(set);for(const k of [...set]){const z=P[k/N|0][k%N];if(z&&z.k&&PU.has(k)){z.k=0;fr++;draw(z)}}for(const k of [...set]){const z=P[k/N|0][k%N];if(z&&z.k){z.k--;if(!z.k)fr++;draw(z);set.delete(k);SFX.chain()}}
-    for(const [[r,c],len] of sp){set.delete(r*N+c);const x=P[r][c];x.p=len>=5?"f":"l";draw(x);vib(25)}if(sp.length)SFX.make();
+    for(const [[r,c],len] of sp){const had=set.delete(r*N+c);const x=P[r][c];x.p=len>=5?"f":"l";draw(x);vib(25);if(had&&tl[r][c]>0&&!SD[r][c]){tl[r][c]--;if(!tl[r][c]){broken++;fly(r,c)}}}if(sp.length)SFX.make();
     clearSet(set,combo);paint();SFX.match(combo);vib(10);
     if(combo>1){toast("كومبو ×"+combo);if(combo>=3){$("bd").classList.remove("shk");void $("bd").offsetWidth;$("bd").classList.add("shk")}if(combo>=5)unlock("cb5")}
     await sleep(240);await settle();
@@ -2117,6 +2246,7 @@ function win(){
   window.mTrack?.("stage",sr);ls("wrfail","{}");
   if(firstWin&&window.stageShow)window.stageShow(lvl);
   const w=Math.floor(lvl/7),s=lvl%7,f=(s==0||s==6)?"\n🎓 المعلّم: "+FACTS[w]:"";
+  if(mode==="story")ls("wr",Math.min(48,lvl+1));
   if(lvl>=48){ls("wr",0);show("اكتملت العجائب السبع!","بنيت كل العجائب. النقاط: "+score+f,"العب من جديد",()=>{lvl=0;score=0;init()});return}
   show(bossActive?"🏆 انتصرت على الزعيم!":(s==6?"اكتملت "+WN[w][0]:"اكتملت المرحلة "+(s+1)),"★".repeat(sr)+"☆".repeat(3-sr)+"  🪙 +"+(10+sr*5)+(bossActive?"\n🎁 مكافأة هزيمة الزعيم: +"+(150+w*10)+" 🪙":"")+"\n"+(s==6?"أنهيت العجيبة بكل مراحلها.":(bossActive?"أسقطت طاقة الزعيم.":obj==1?"جمعت كل الأحجار المطلوبة.":obj==2?"فككت كل السلاسل.":"كسرت كل المربعات."))+f,s==6?"العجيبة التالية":"المرحلة التالية",()=>{lvl++;init()});
 }
@@ -2627,7 +2757,7 @@ function closeMenu(){$("mn").classList.remove("on");if(!P&&!$("mapView").classLi
 $("mnClose").onclick=closeMenu;
 $("mn").addEventListener("click",e=>{if(e.target===$("mn"))closeMenu()});
 $("graphicsQuality").onchange=e=>applyGraphicsQuality(e.target.value,true);
-$("cityClose").onclick=()=>{$("cityView").classList.remove("on");if(!P&&window.__openMap)window.__openMap()};$("cityView").addEventListener("click",e=>{if(e.target===$("cityView"))$("cityView").classList.remove("on")});$("cityGrid").onclick=e=>{const b=e.target.closest("[data-city-w]");if(!b||b.disabled)return;const w=+b.dataset.cityW;const first=w*7;const target=maxL>=first+7?first+6:Math.max(first,Math.min(first+6,maxL));if(go("story",target)!==false)$("cityView").classList.remove("on")};
+$("cityClose").onclick=()=>{$("cityView").classList.remove("on");if(!P&&window.__openMap)window.__openMap()};$("cityView").addEventListener("click",e=>{if(e.target===$("cityView"))$("cityView").classList.remove("on")});$("cityGrid").onclick=e=>{const b=e.target.closest("[data-city-w]");if(!b||b.disabled)return;const w=+b.dataset.cityW;const target=nextStage(w);if(go("story",target)!==false)$("cityView").classList.remove("on")};
 
 $("m0").onclick=()=>$("mn").classList.remove("on");
 $("m1").onclick=()=>go("story",Math.min(48,+ls("wr")||0));
@@ -2725,13 +2855,13 @@ document.addEventListener("visibilitychange",()=>{
 });
 
 let stars={};try{stars=JSON.parse(ls("wrst")||"{}")}catch(e){}
-function spawnBomb(){const c=[];for(let r=0;r<N;r++)for(let k=0;k<N;k++){const q=P[r][k];if(q&&q.t!=="C"&&q.t!=="W"&&!q.p&&!q.k&&!(SD[r]&&SD[r][k])&&!(tl[r]&&tl[r][k]>0))c.push(q)}if(!c.length)return;const q=c[Math.random()*c.length|0];q.p="b";draw(q);toast("🌼 زهرة ذهبية!");SFX.bombSpawn()}
+function spawnBomb(){let c=[];const t=[];for(let r=0;r<N;r++)for(let k=0;k<N;k++){const q=P[r][k];if(q&&q.t!=="C"&&q.t!=="W"&&!q.p&&!q.k&&!(SD[r]&&SD[r][k]))(tl[r]&&tl[r][k]>0?t:c).push(q)}if(!c.length)c=t;if(!c.length)return;const q=c[Math.random()*c.length|0];q.p="b";draw(q);toast("🌼 زهرة ذهبية!");SFX.bombSpawn()}
 </script>
 <div id="splash"><div class="sp-rays"></div><div class="sp-sun"></div><div class="sp-cloud c1"></div><div class="sp-cloud c2"></div><div class="sp-cloud c3"></div>
 <div class="sp-top"><div class="sp-hero"><div class="sp-pyr"><div class="sr"><b style="--n:20"></b></div><div class="sr"><b style="--n:19"></b><b style="--n:18"></b></div><div class="sr"><b style="--n:17"></b><b style="--n:16"></b><b style="--n:15"></b></div><div class="sr"><b style="--n:14"></b><b style="--n:13"></b><b style="--n:12"></b><b style="--n:11"></b></div><div class="sr"><b style="--n:10"></b><b style="--n:9"></b><b style="--n:8"></b><b style="--n:7"></b><b style="--n:6"></b></div></div><div class="sp-sand"></div></div>
 <h1><em>العجائب</em><span>7</span></h1><p>طابق الأحجار، وشيّد عجائب العالم القديم حجراً حجراً</p>
 <div class="sp-row"><span style="--i:0">🔺</span><span style="--i:1">🌿</span><span style="--i:2">🏛️</span><span style="--i:3">⚡</span><span style="--i:4">⚱️</span><span style="--i:5">🗿</span><span style="--i:6">🗼</span></div></div>
-<div class="sp-bot"><div class="ld"><i></i></div><button id="splBtn" type="button">ابدأ اللعب</button><small>٧ عجائب ✦ ٤٩ مرحلة</small><small id="verTag" dir="ltr" style="display:block;margin-top:6px;opacity:.9;font-size:13px;font-weight:700;letter-spacing:.5px">v35 · a88b2597</small></div></div><div id="netb">غير متصل — اللعبة تعمل بدون إنترنت</div>
+<div class="sp-bot"><div class="ld"><i></i></div><button id="splBtn" type="button">ابدأ اللعب</button><small>٧ عجائب ✦ ٤٩ مرحلة</small><small id="verTag" dir="ltr" style="display:block;margin-top:6px;opacity:.9;font-size:13px;font-weight:700;letter-spacing:.5px">v64</small></div></div><div id="netb">غير متصل — اللعبة تعمل بدون إنترنت</div>
 <script>
 (function(){
 const g=k=>{try{return localStorage.getItem(k)}catch(e){return null}},st=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
@@ -3008,6 +3138,66 @@ html body #gChips button.lk img{filter:grayscale(1) brightness(.6)}
 #gCard [data-do]{width:100%;padding:12px;font:700 19px Tajawal,sans-serif;border:0;border-radius:14px;background:#e8780f;color:#fff}
 #gCard [data-do][disabled]{background:#b9a98a;color:#fffa}
 </style>
+<style id="list-map-css">#mapList{flex:1;overflow-y:auto;overscroll-behavior:contain;position:relative;padding:10px 12px 28px}
+#mapList .mi{max-width:520px;margin:0 auto}
+/* ملخص + متابعة */
+.mp-sum{display:flex;gap:6px;margin-bottom:8px}
+.mp-sum div{flex:1;text-align:center;background:#1b2f52;border:1.5px solid #3f5f95;border-radius:11px;padding:5px 2px;font-size:11px;color:#b9cdf0;line-height:1.3}
+.mp-sum b{display:block;color:#ffd95a;font-size:17px}
+.mp-go{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:11px 8px;margin-bottom:8px;border-radius:14px;border:3px solid #ffe08a;background:linear-gradient(#ffb23c,#e87a00);color:#3a1d00;font:800 16px Tajawal,sans-serif;box-shadow:0 3px 8px #0006;cursor:pointer}
+.mp-go small{font-weight:600;font-size:12px;opacity:.85;display:block}
+.mp-dev{margin-bottom:8px;padding:5px 8px;border-radius:9px;background:#5b2a6e;border:1.5px dashed #d9a4ef;font-size:12px;text-align:center;color:#f3ddff}
+/* دليل الألوان */
+.mp-key{display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:center;margin:2px 0 12px;font-size:11.5px;color:#c9d6ee}
+.mp-key span{display:inline-flex;align-items:center;gap:4px}
+.mp-key i{display:inline-block;width:15px;height:15px;border-radius:50%;border:2px solid #0006;font-style:normal;font-size:9px;line-height:11px;text-align:center}
+/* بطاقة العجيبة */
+.mw{margin-bottom:14px;border-radius:16px;overflow:hidden;background:#15284a;border:3px solid #3f5f95;box-shadow:0 4px 10px #0007}
+.mw.cur{border-color:#ffb23c;box-shadow:0 0 0 2px #ffb23c55,0 4px 14px #0009}
+.mw.done{border-color:#58c15b}
+.mw.lock{border-color:#4a5568}
+.mt{position:relative;height:96px;overflow:hidden;background:#243b66}
+.mt img,.mt svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.mw.lock .mt img,.mw.lock .mt svg{filter:grayscale(1) brightness(.45)}
+.mt-shade{position:absolute;inset:0;background:linear-gradient(to top,#07101f 0%,#07101fb0 38%,transparent 75%)}
+.mt-info{position:absolute;right:10px;bottom:7px;left:10px;display:flex;align-items:flex-end;justify-content:space-between;gap:8px}
+.mt-info div{min-width:0}
+.mt-info small{display:block;font-size:11px;color:#ffd98a;font-weight:700}
+.mt-info b{display:block;font-size:17px;line-height:1.2;text-shadow:0 2px 3px #000}
+.mt-badge{flex:none;padding:3px 9px;border-radius:20px;font-size:11.5px;font-weight:800;background:#31507f;border:1.5px solid #6f93d1;color:#e7f0ff;white-space:nowrap}
+.mw.cur .mt-badge{background:#e87a00;border-color:#ffd35a;color:#fff}
+.mw.done .mt-badge{background:#2f8f3a;border-color:#8be093;color:#fff}
+.mw.lock .mt-badge{background:#3a424f;border-color:#6b7482;color:#c9d0da}
+.mbar{height:6px;background:#0c1730}
+.mbar i{display:block;height:100%;background:linear-gradient(90deg,#ffd54a,#ff9a0d);transition:width .3s}
+.mw.done .mbar i{background:linear-gradient(90deg,#7fe085,#2f9e3a)}
+.mrow{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;padding:10px 10px 11px}
+/* زر المرحلة */
+.lv{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:50px;padding:2px 0;border-radius:13px;border:2px solid #0008;font-family:Tajawal,sans-serif;color:#fff;cursor:pointer;background:#3b66b0;box-shadow:inset 0 2px 0 #ffffff44,0 2px 3px #0006}
+.lv b{font-size:18px;line-height:1.05}
+.lv small{font-size:9.5px;line-height:1.1;color:#ffe27a;min-height:11px;letter-spacing:-1px}
+.lv.open{background:linear-gradient(#4f82d6,#3560ad)}
+.lv.done{background:linear-gradient(#58c85c,#2f8f3a)}
+.lv.cur{background:linear-gradient(#ffa63a,#e8650a);border-color:#fff1b8;animation:lvPulse 1.1s ease-in-out infinite alternate}
+.lv.lock{background:#46505f;color:#aab3c0;cursor:not-allowed;box-shadow:none}
+.lv.boss{border-color:#ffd35a}
+.lv.boss::before{content:"👑";position:absolute;top:-9px;font-size:13px;filter:drop-shadow(0 1px 1px #000)}
+.lv.shake{animation:lvShake .35s}
+@keyframes lvPulse{to{transform:scale(1.09);box-shadow:0 0 12px #ffb23c}}
+@keyframes lvShake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@media(prefers-reduced-motion:reduce){.lv.cur{animation:none}}
+
+html body #mapView #mapScroll,html body #mapView .gbar{display:none!important}
+html body #mapView:not(#_):not(#_)>#mapList{grid-column:1/-1;grid-row:3;min-height:0}
+html body #mapView .mh>span:first-child{flex:1}
+#mapView .mtools{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 8px;grid-column:1/-1;grid-row:2}
+html body #mapView .mtools #mapGift{position:static}
+#mapView .mtools #mapCity{border:0;background:none;padding:0}#mapCity img{height:34px}
+html:root body #mapView#mapView{background:linear-gradient(#bfe6e2,#fbe9c4 40%,#f1d39c)!important}
+.mx{display:flex;justify-content:center;gap:8px;padding:0 10px 10px}
+.mx button{flex:1;min-height:38px;border-radius:12px;border:2px solid #e2a638;background:#fff3cf;color:#4a2e10;font:700 13px Tajawal,sans-serif}
+.mx button.lock{filter:grayscale(1);opacity:.6}.mx button.claimed{opacity:.55}
+</style>
 <script id="level-map">
 const ob=new MutationObserver(()=>{const w=document.getElementById("wonderScene").dataset.wonder;if(w!==undefined)document.body.dataset.w=w});
 ob.observe(document.getElementById("wonderScene"),{attributes:true,attributeFilter:["data-wonder"]});
@@ -3073,7 +3263,7 @@ const spReady=(w,j)=>TEST||stg(w*7+SPQ[j])>0,spClaimed=(w,j)=>!!XS_.c[w+"-"+j];
 const secLocked=k=>!TEST&&k>0&&!XS_.q[k-1];
 const sideReward=w=>60+w*10,secReward=k=>k===6?400:120+k*30;
 const ov=document.createElement("div");ov.id="mapView";
-ov.innerHTML=`<div class="mh"><button id="mapX" aria-label="العودة"><img src="${A.back}" alt="العودة"></button><b id="gSum"></b><div class="mhr"><button id="mapShop" aria-label="السوق"><span>🪙</span><b id="gCoins">0</b><span>🛒</span></button><button id="mapSet" aria-label="الإعدادات">⚙️</button><button id="mapCity" aria-label="مدينتي"><img src="${A.cup}" alt=""></button></div></div><div id="mapScroll"><canvas></canvas></div><div class="gbar"><div class="gnav"><button id="gPrev" aria-label="السابقة">▼</button><div><small id="gTxt"></small><u><i id="gBar"></i></u></div><button id="gNext" aria-label="التالية">▲</button></div><div id="gChips">${NAMES8.map((n,w)=>`<button data-w="${w}" aria-label="${n}"><img src="${A["w"+w]||A.cup}" alt=""></button>`).join("")}</div><div><button id="gGo">▶ تابع اللعب</button><button id="gZoom" aria-label="تكبير وتصغير">🔍</button></div></div>`;
+ov.innerHTML=`<div class="mh"><span>🗺️ خريطة المراحل</span><button id="mapX">إغلاق ✕</button></div><div class="mtools"><button id="mapShop" aria-label="السوق"><span>🪙</span><b id="gCoins">0</b><span>🛒</span></button><button id="mapSet" aria-label="الإعدادات">⚙️</button><button id="mapCity" aria-label="مدينتي"><img src="${A.cup}" alt=""></button></div><div id="mapScroll"><canvas></canvas></div><div class="gbar"><div class="gnav"><button id="gPrev" aria-label="السابقة">▼</button><div><small id="gTxt"></small><u><i id="gBar"></i></u></div><button id="gNext" aria-label="التالية">▲</button></div><div id="gChips">${NAMES8.map((n,w)=>`<button data-w="${w}" aria-label="${n}"><img src="${A["w"+w]||A.cup}" alt=""></button>`).join("")}</div><div><button id="gGo">▶ تابع اللعب</button><button id="gZoom" aria-label="تكبير وتصغير">🔍</button></div></div>`;
 document.body.appendChild(ov);
 const sheet=document.createElement("div");sheet.id="gCard";ov.appendChild(sheet);
 ov.insertAdjacentHTML("beforeend",'<button id="mapGift" type="button" hidden></button>');
@@ -3116,6 +3306,16 @@ gl_FragColor=vec4(col*l+vec3(.3,.6,1.)*pow(r,4.)*.5,1.);}`);
 }
 function add(html,cls,pos,base,attr){
  const e=document.createElement(cls==="gc"?"i":"button");e.className=cls;e.innerHTML=html;Object.assign(e.dataset,attr);sc.appendChild(e);items.push({e,pos,base});
+ /* v64: إمكانية الوصول — الزخارف مخفية عن قارئ الشاشة، والعقد لها أسماء مفهومة */
+ try{const en=document.documentElement.dataset.lang==="en",nm=w=>en&&window.__t?window.__t(NAMES8[w]):NAMES8[w];
+  if(cls==="gc"||cls==="gp"||cls.indexOf("gs")===0){e.setAttribute("aria-hidden","true");e.tabIndex=-1}
+  else if(attr&&attr.l!==undefined&&cls.indexOf("gm")===0){const l=+attr.l,k=l%7+1,n=Math.min(3,(stars||{})[l]|0),lk=cls.indexOf(" lock")>0;
+   e.setAttribute("aria-label",en?`Stage ${k} - ${nm(l/7|0)}${lk?" (locked)":n?" - "+n+" of 3 stars":""}`:`المرحلة ${k} - ${NAMES8[l/7|0]}${lk?" (مقفلة)":n?" - "+n+" من 3 نجوم":""}`)}
+  else if(attr&&attr.xk==="sec"){e.setAttribute("aria-label",en?`Secret challenge ${+attr.k+1}`:`تحدٍّ سرّي ${+attr.k+1}`)}
+  else if(attr&&attr.xk==="side"){e.setAttribute("aria-label",en?`Side challenge - ${nm(+attr.iw)}`:`تحدّي ${NAMES8[+attr.iw]}`)}
+  else if(attr&&attr.xk==="sp"){const t=["صندوق الكنز","سوق الحجّاج","صندوق الأثر"][+attr.j],te=["Treasure chest","Pilgrims' Market","Relic chest"][+attr.j];e.setAttribute("aria-label",en?te:t)}
+  else if(attr&&attr.w!==undefined&&cls.indexOf("gw")===0){e.setAttribute("aria-label",nm(+attr.w))}
+ }catch(_){}
 }
 const DEC={
  gull:'<svg viewBox="0 0 90 40"><g fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 18Q14 6 23 18Q32 6 41 18"/><path d="M50 10Q57 2 64 10Q71 2 78 10"/><path d="M30 34Q36 28 42 34Q48 28 54 34"/></g></svg>',
@@ -3219,8 +3419,8 @@ sc.onclick=e=>{
 };
 const close=()=>{sheet.classList.remove("on");ov.classList.remove("on")};
 function open(){
- shown_prev=-1;ov.classList.add("on");if(!gl)initGL();build();updCoins();q("#mapX").style.display=(P&&!over)?"":"none";
- lat=0;const cw=Math.max(0,Math.min(T-1,lvl))/7|0;lon=C(cw)-40;shown=-1;vx=vy=0;target=null;render();label();fly(cw);
+ shown_prev=-1;ov.classList.add("on");build();updCoins();q("#mapX").style.display=(P&&!over)?"":"none";
+ lat=0;const cw=Math.max(0,Math.min(T-1,lvl))/7|0;lon=C(cw)-40;shown=-1;vx=vy=0;target=null;const card=list.querySelector(".mw.cur");list.scrollTop=card?Math.max(0,card.offsetTop-list.offsetTop-10):0;
 }
 q("#mapX").onclick=()=>{close()};
 q("#mapSet").onclick=()=>openMenu();
@@ -3303,6 +3503,34 @@ function finishSide(s){
 {const g0=go;go=function(){if(!window.__keepSide){const s=window.__side;if(s&&s.old!==undefined)qlv=s.old;window.__side=null;window.__sideEnd=0}return g0.apply(this,arguments)}}
 {const m0=mkGoals;mkGoals=function(){const r=m0.apply(this,arguments),s=window.__side;if(s&&s.n&&mode==="quest")r.forEach(x=>x.n=s.n);return r}}
 
+
+/* ===== تصميم قائمة البطاقات (من الإصدار 47) ===== */
+const list=document.createElement("div");list.id="mapList";ov.insertBefore(list,sheet);
+ov.querySelector(".mtools").appendChild(q("#mapGift"));
+const xb=(cls,attr,text)=>`<button class="${cls}" ${attr}>${text}</button>`;
+build=function(){
+ const cur=Math.max(0,Math.min(T-1,lvl)),cw=cur/7|0,top=list.scrollTop;let done7=0,total=0;
+ for(let w=0;w<7;w++){if(done(w)===7)done7++;total+=islStars(w)}
+ let o=`<div class="mi"><div class="mp-sum"><div><b>${cur+1} / ${T}</b>المرحلة الحالية</div><div><b>${done7} / 7</b>عجائب مكتملة</div><div><b>${total} / ${T*3}</b>النجوم ★</div></div><button class="mp-go" data-l="${cur}"><span>▶</span><span>تابع اللعب<small>المرحلة ${cur%7+1} — ${WN[cw][0]}</small></span></button>`;
+ for(let w=0;w<7;w++){
+  const first=w*7,locked=first>maxL,cnt=done(w),cls=locked?"lock":w===cw?"cur":cnt===7?"done":"open";
+  const badge=locked?"🔒 مقفلة":cnt===7?"✓ مكتملة":w===cw?"🧱 قيد البناء":"مفتوحة";
+  let pic="";try{pic=window.__wonderPic(w)}catch(e){}
+  o+=`<section class="mw ${cls}"><div class="mt">${pic}<div class="mt-shade"></div><div class="mt-info"><div><small>العجيبة ${w+1} من 7 · ${cnt}/7 مراحل</small><b>${WN[w][1]} ${WN[w][0]}</b></div><span class="mt-badge">${badge}</span></div></div><div class="mbar"><i style="width:${cnt/7*100}%"></i></div><div class="mrow">`;
+  for(let k=0;k<7;k++){const i=first+k,lk=i>maxL,n=stg(i),c=lk?"lock":i===cur?"cur":n?"done":"open";
+   o+=xb(`lv ${c}${k===6?" boss":""}`,`data-l="${i}"`,`<b>${lk?"🔒":k+1}</b><small>${!lk&&n?"★".repeat(n):""}</small>`)}
+  const sp=(j,ic,t)=>xb(spClaimed(w,j)&&j!==1?"claimed":spReady(w,j)?"":"lock",`data-xk="sp" data-iw="${w}" data-j="${j}"`,ic+" "+t);
+  o+=`</div><div class="mx">${sp(0,"🎁","كنز")}${sp(1,"🛒","سوق")}${sp(2,"🏺","أثر")}${xb(sideOpen(w)?"":"lock",`data-xk="side" data-iw="${w}"`,(sideDone(w)?"🏅":"⚔️")+" تحدٍّ")}</div></section>`;
+ }
+ const so=secretOpen();
+ o+=`<section class="mw ${so?"open":"lock"}"><div class="mrow">${[0,1,2,3,4,5,6].map(k=>xb(`lv ${!so||secLocked(k)?"lock":XS_.q[k]?"done":"open"}`,`data-xk="sec" data-k="${k}" data-iw="7"`,`<b>${k+1}</b>`)).join("")}</div><div class="mx"><button data-xk="secinfo">🔮 ${NAMES8[7]} ${so?"":"🔒"}</button></div></section>`;
+ list.innerHTML=o+"</div>";list.scrollTop=top;
+};
+render=label=function(){};
+list.onclick=e=>{const g=e.target.closest("button");if(!g)return;const k=g.dataset.xk;
+ if(k){if(k==="secinfo"||(k==="sec"&&!secretOpen()))secLockCard();else xTap(g);return}
+ const l=+g.dataset.l;if(l>maxL){sfx("bad");return}
+ if(go("story",l)!==false)close()};
 })();
 </script>
 
@@ -4253,7 +4481,7 @@ $("volS").oninput=e=>{VOL.s=e.target.value/100;ls("wrvols",VOL.s);if(AUD)AUD.sx.
 $("volS").onchange=()=>SFX.match(1);
 
 /* ---- تصدير / استيراد / إعادة ضبط ---- */
-const SETTINGS=["wr-quality","wrvib","wrm","wrvolm","wrvols"];
+const SETTINGS=["wr-quality","wrvib","wrm","wrvolm","wrvols","wrlang"];
 const keys=()=>{const a=[];try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(/^wr[\w-]*$/.test(k)&&!SETTINGS.includes(k))a.push(k)}}catch(e){}return a};
 function box(title,value,action,fn){
   const b=el(`<div id="dataBox"><div><div class="t"></div><textarea></textarea><div class="row"><button type="button" class="a"></button><button type="button" class="c">إغلاق</button></div></div></div>`);
@@ -4324,11 +4552,11 @@ function startTut(){
   const text=()=>{tut.box.firstChild.textContent=STEPS[tut.step];tut.box.querySelector("button").textContent=tut.step===2?"ابدأ اللعب":"تخطي الشرح"};text();
   tut.t=setInterval(()=>{
     if(!tut)return;
-    const hide=over||isOn("ov")||isOn("mn")||isOn("mapView");
+    const hide=over||isOn("ov")||isOn("mn")||isOn("mapView")||!!document.querySelector(".st-ov");
     tut.box.style.display=hide?"none":"";
     if(!hide){const b=$("bd").getBoundingClientRect(),land=innerWidth>innerHeight,sc=$("wonderScene").getBoundingClientRect(),st=tut.box.style;
       st.width=(land?sc.width:Math.min(innerWidth-12,400))+"px";st.left=(land?sc.left+sc.width/2:innerWidth/2)+"px";
-      st.top=(land?innerHeight-tut.box.offsetHeight-6:Math.min(b.bottom+6,innerHeight-tut.box.offsetHeight-4))+"px";
+      {const h=tut.box.offsetHeight,below=b.bottom+6;st.top=(land?innerHeight-h-6:(below+h<=innerHeight-4?below:Math.max(4,b.top-h-6)))+"px"}
       const key=[b.left,b.top,b.width].map(Math.round).join();if(key!==tut.key){tut.key=key;tut.move=null}}
     if(hide||busy){tut.hand.style.display="none";tut.move=null;return}
     time=tmax; /* لا يُحتسب الوقت أثناء الشرح */
@@ -5878,7 +6106,7 @@ const V=window.CHVOICE={
  li:{idle:snd(t=>{tn(90,t,.5,{ty:"sawtooth",v:.08,to:70,lp:450});nz(t,.45,{ft:"lowpass",f:380,v:.07})})},
  pr:{idle:snd(t=>{bell(523,t,.5,.035,0,.5);bell(659,t+.12,.6,.03,0,.5)})}
 };
-window.chSay=(c,r,text)=>{const e=document.createElement("div");e.className="al-fx al-say ch-say";
+window.chSay=(c,r,text)=>{try{window.__speak&&window.__speak(text,{boss:1})}catch(_){}const e=document.createElement("div");e.className="al-fx al-say ch-say";
   e.style.left=Math.max(0,Math.min(N-1,c))*100/N+"%";e.style.top=Math.max(0,Math.min(N-1,r))*100/N+"%";
   const s=document.createElement("span");s.textContent=text;e.appendChild(s);pcs.appendChild(e);setTimeout(()=>e.remove(),1350)};
 const BODY={mu:".mu-body",co:".co-body",an:".an-body",gm:".gm-rig",li:".li-ob img",pr:".pr-ob img"};
@@ -6210,7 +6438,11 @@ const M=new Audio("data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYwLj
 const ids=["mapView","cityView"],real=Object.getOwnPropertyDescriptor(Document.prototype,"hidden").get;
 const on=()=>ids.some(i=>{const e=document.getElementById(i);return !!e&&e.classList.contains("on")});
 const tgt=()=>{try{return on()&&!real.call(document)&&musicOn&&!mute?.2*VOL.m:0}catch(e){return 0}};
-const tick=()=>{const t=tgt(),v=M.volume;
+/* عند العودة إلى خريطة المراحل تبدأ موسيقاها من جديد (لا تكمل من حيث توقفت) */
+let wasOn=false;
+const edge=()=>{const n=on();if(n&&!wasOn){try{M.pause();M.currentTime=0;M.volume=0}catch(e){}}wasOn=n};
+try{ids.forEach(i=>{const e=document.getElementById(i);if(e)new MutationObserver(edge).observe(e,{attributes:true,attributeFilter:["class"]})})}catch(e){}
+const tick=()=>{edge();const t=tgt(),v=M.volume;
  if(t>0&&M.paused){M.play().catch(()=>{})}
  const nv=v+Math.max(-.04,Math.min(.02,t-v));M.volume=Math.max(0,Math.min(1,nv));
  if(t===0&&M.volume<.005&&!M.paused)M.pause()};
@@ -6250,7 +6482,7 @@ function callout(n){
  d.className="combo-callout t"+Math.min(6,n);
  d.style.setProperty("--c1",k.c1);d.style.setProperty("--c2",k.c2);d.style.setProperty("--g",k.g);
  d.innerHTML=k.t+" <small>×"+n+"</small>";
- bd.appendChild(d);last=d;
+ bd.appendChild(d);last=d;try{window.__speak&&window.__speak(k.t,{n:n})}catch(e){}
  setTimeout(()=>{if(last===d)last=null;d.remove()},1450);
  if(n>=4&&!lite()){
   const f=document.createElement("div");f.className="cmb-flash";f.style.setProperty("--g",k.g);bd.appendChild(f);setTimeout(()=>f.remove(),600);
@@ -6266,16 +6498,36 @@ function sparks(bd,cnt){
   setTimeout(()=>e.remove(),1200);
  }
 }
-/* صوت صاعد: سلّم نغمات يعلو مع طول السلسلة */
-try{const m0=SFX.match;SFX.match=function(c){const r=m0.apply(this,arguments);
- try{if(c>=2){const t=sfxOK();if(t){const n=Math.min(7,c+1),b=4+Math.min(c,8)*2;
-  for(let i=0;i<n;i++)bell(hz(b+i*2),t+.05+i*.055,.55,.045+Math.min(c,6)*.004);
-  if(c>=4)nz(t+.02,.3,{ft:"highpass",f:2500,to:7000,q:1,v:.06+c*.005});
-  if(c>=6)tn(hz(b-7),t,.5,{ty:"sine",v:.12,to:hz(b-9)})}}}catch(e){}
+/* صوت الكومبو v2: أرپيج لؤلؤي على السلّم الخماسي يعلو مع السلسلة + وميض + وتر ختامي + دفعة جهيرة */
+try{const m0=SFX.match;SFX.match=function(c){
+ if(!(c>=2))return m0.apply(this,arguments);
+ const r=m0.call(this,1);
+ try{const t=sfxOK();if(t){
+  const lt=lite(),lv=Math.min(c,8),mf=m=>440*Math.pow(2,(m-69)/12),PE=[0,2,4,7,9];
+  const root=60+Math.min(c-2,6)*2,n=Math.min(lt?5:9,c+3),gap=Math.max(.034,.062-c*.004);
+  const pm=i=>root+PE[i%5]+12*Math.floor(i/5);
+  /* أرپيج صاعد لامع */
+  for(let i=0;i<n;i++){const f=mf(pm(i)+12),tt=t+.03+i*gap,v=.05+i*.004;
+   bell(f,tt,.6+i*.03,v,"s",.55);
+   tn(f*2,tt,.14,{ty:"triangle",v:v*.5,wet:.4});
+   if(!lt&&i%2===0)tn(f*1.002,tt,.3,{ty:"sine",v:v*.5,det:[-7,7],wet:.5})}
+  /* «دينغ» العملة في البداية */
+  tn(mf(root+24),t,.09,{ty:"square",v:.035,lp:5000});tn(mf(root+31),t+.07,.35,{ty:"square",v:.035,lp:5000,wet:.4});
+  /* وتر ختامي مشرق */
+  if(c>=3){const ct=t+.03+n*gap+.02;[0,4,7,12].forEach((d,i)=>bell(mf(root+12+d),ct,1.1+i*.1,.055,"s",.65));
+   tn(mf(root-12),ct,.9,{ty:"sine",v:.1,wet:.4})}
+  /* غبار نجوم متلألئ */
+  if(c>=3)nz(t+.02,.5,{ft:"highpass",f:4500,to:9000,q:1,v:.05+c*.004,wet:.5});
+  /* دفعة جهيرة وصعود هوائي للسلاسل الطويلة */
+  if(c>=4){tn(mf(root-24),t,.35,{ty:"sine",v:.2,to:mf(root-36)});nz(t,.28,{f:500,to:5200,q:1.4,v:.06+c*.004,wet:.3})}
+  if(c>=5&&!lt)for(let i=0;i<6;i++)bell(mf(pm(n+i)+12),t+.05+n*gap+.18+i*.05,.5,.035,"s",.6);
+  if(c>=6){tn(mf(root-12),t,1.1,{ty:"sawtooth",v:.05,lp:1400,lpTo:300,det:[-9,9],wet:.35});
+   [0,7,12,16].forEach((d,i)=>bell(mf(root+24+d),t+.5+i*.07,1.4,.05,"s",.7));nz(t+.5,1,{ft:"highpass",f:6500,v:.045,wet:.55})}
+ }}catch(e){}
  return r}}catch(e){}
 /* نخفي إشعار «كومبو ×N» القديم لأن العبارة الجديدة تحلّ محلّه */
 try{const t0=toast;toast=function(s){if(typeof s==="string"&&/^كومبو ×/.test(s))return;return t0.apply(this,arguments)}}catch(e){}
-try{const c0=clearSet;clearSet=function(set,combo){const r=c0.apply(this,arguments);try{if(combo>=2)callout(combo)}catch(e){}return r}}catch(e){}
+try{const c0=clearSet;clearSet=function(set,combo){const r=c0.apply(this,arguments);try{if(combo>=3)callout(combo)}catch(e){}return r}}catch(e){}
 })();
 </script>
 <style id="celebrate-css">
@@ -6310,7 +6562,7 @@ function celebrate(w){
  const d=document.createElement("div");d.className="cel ox";
  d.innerHTML='<div class="ci"><img alt="" src="'+src+'"></div><div class="cp"></div>';
  const ci=d.firstChild;ci.style.setProperty("--ar",iw/ih);ci.style.setProperty("--cg",GLOW[w]);
- d.lastChild.textContent=pick(rate()===3?P3:rate()===2?P2:P1);
+ d.lastChild.textContent=pick(rate()===3?P3:rate()===2?P2:P1);try{window.__speak&&window.__speak(d.lastChild.textContent,{n:rate()+2})}catch(_){}
  box.insertBefore(d,box.firstChild);
 }
 try{const w0=win;win=function(){const r=w0.apply(this,arguments);try{if(typeof over!=="undefined"&&over&&$("ov").classList.contains("on"))celebrate(who())}catch(e){console.error(e)}return r}}catch(e){}
@@ -6522,7 +6774,7 @@ const os=window.stageShow;window.stageShow=l=>{os(l);const w=Math.floor(l/7);if(
 // شرح كل ميزة عند أول استعمال لها
 const TIPS=[["مدينتي ومتحفي","اجمع آثار العجائب وزيّن مدينتك بعملاتك."],["ترتيب الأصدقاء","أرسل رمزك لصديق والصق رمزه لتتنافسا أسبوعياً."],["ادعُ صديقاً","شارك اللعبة لتكسب قلباً مرة كل يوم."]];
 document.addEventListener("click",e=>{const b=e.target.closest?.("button");if(!b)return;
-  const i=TIPS.findIndex(t=>b.textContent.includes(t[0]));if(i<0||ls("wrtipf"+i))return;ls("wrtipf"+i,"1");
+  const i=TIPS.findIndex(t=>(b.textContent.includes(t[0])||b.textContent.includes(window.__t(t[0]))));if(i<0||ls("wrtipf"+i))return;ls("wrtipf"+i,"1");
   const d=document.createElement("button");d.type="button";d.textContent="💡 "+TIPS[i][1]+" (اضغط للإغلاق)";
   d.style.cssText="position:fixed;bottom:16px;left:16px;right:16px;z-index:99;padding:14px;border:2px solid #e9b44c;border-radius:16px;background:#3b250f;color:#fff3da;font:700 15px Tajawal,sans-serif;direction:rtl";
   d.onclick=()=>d.remove();document.body.appendChild(d)},true);
@@ -6618,6 +6870,175 @@ const oi=init;init=function(){oi.apply(this,arguments);
   if(mode==="story"&&w>0&&lvl%7===0&&!ls("wrcine"+w)){ls("wrcine"+w,"1");cinema(w)}};
 })();
 </script>
+<style id="v59-unify">
+html:root body:not(#_a):not(#_b):not(#_c){background:linear-gradient(#0f5f59,#0c4742) fixed!important}
+html:root body:not(#_a):not(#_b):not(#_c) :is(#refTitle,#refScore,#refInfo,#refTime){background:#fbefd3!important;color:#4a2f12!important;border:1px solid #d9a441!important;box-shadow:0 2px 6px #0004!important;text-shadow:none!important}
+html:root body:not(#_a):not(#_b):not(#_c) :is(#refTitle,#refScore,#refInfo,#refTime) *{color:#4a2f12!important;text-shadow:none!important}
+html:root body:not(#_a):not(#_b):not(#_c) :is(#refTitle,#refScore,#refInfo,#refTime)::before,html:root body:not(#_a):not(#_b):not(#_c) :is(#refTitle,#refScore,#refInfo,#refTime)::after{display:none!important}
+html:root body:not(#_a):not(#_b):not(#_c) #pu button{background:linear-gradient(#1f9a8c,#127266)!important;border:1px solid #e2a638!important;box-shadow:0 3px 0 #0a4a43!important}
+html:root body:not(#_a):not(#_b):not(#_c) #bd{border:3px solid #e2a638!important;box-shadow:0 4px 12px #0005!important}
+html:root body:not(#_a):not(#_b):not(#_c) #wonderScene{border-color:#e2a638!important;box-shadow:none!important}
+html:root body:not(#_a):not(#_b):not(#_c) :is(#pbx,#hb,#mnb){background:linear-gradient(#1f9a8c,#127266)!important;border-color:#e2a638!important}
+html:root body:not(#_a):not(#_b):not(#_c) #mapView .gbar{background:#0c4742!important}
+html:root body:not(#_a):not(#_b):not(#_c) #mapView .gbar>div{background-color:transparent!important}
+</style>
+<script src="firebase-config.js"></script>
+<script>
+(function(){
+"use strict";
+var CFG=window.FIREBASE_CONFIG;
+if(!CFG||!CFG.apiKey||!CFG.projectId)return;
+var V="10.12.2",BASE="https://www.gstatic.com/firebasejs/"+V+"/";
+var SKIP={"wr-quality":1,"wrip":1,"wruid":1,"wrlang":1};
+var LS=localStorage,rawSet=Storage.prototype.setItem,applying=false,db=null,auth=null,user=null,timer=0,busy=false;
+function say(t){try{if(typeof toast==="function")toast(t)}catch(e){}}
+function mine(k){return k.indexOf("wr")===0&&!SKIP[k]}
+function collect(){var o={};try{for(var i=0;i<LS.length;i++){var k=LS.key(i);if(mine(k))o[k]=LS.getItem(k)}}catch(e){}return o}
+function J(s){try{return JSON.parse(s||"{}")||{}}catch(e){return {}}}
+function prog(o){var st=J(o.wrst),k=Object.keys(st).filter(function(i){return st[i]});
+  return [k.length,k.reduce(function(a,i){return a+(+st[i]||0)},0),+o.wrbest||0]}
+function merge(L,C){
+  var a=prog(L),b=prog(C),c=0;for(var i=0;i<3&&!c;i++)c=a[i]-b[i];
+  var out=Object.assign({},c>=0?C:L,c>=0?L:C);
+  var sl=J(L.wrst),sc=J(C.wrst),st={};
+  Object.keys(sl).concat(Object.keys(sc)).forEach(function(k){st[k]=Math.max(+sl[k]||0,+sc[k]||0)});
+  if(Object.keys(st).length)out.wrst=JSON.stringify(st);
+  var al=Object.assign({},J(L.wra),J(C.wra));if(Object.keys(al).length)out.wra=JSON.stringify(al);
+  ["wr","wrmax","wrbest"].forEach(function(k){var m=Math.max(+L[k]||0,+C[k]||0);if(L[k]!==undefined||C[k]!==undefined)out[k]=String(m)});
+  return out}
+function same(a,b){var ka=Object.keys(a),kb=Object.keys(b);if(ka.length!==kb.length)return false;return ka.every(function(k){return a[k]===b[k]})}
+function ref(){return db.collection("users").doc(user.uid)}
+async function upload(){
+  if(!user||!db||busy)return;busy=true;
+  try{await ref().set({data:collect(),updated:firebase.firestore.FieldValue.serverTimestamp(),v:1});setStatus("☁️ آخر حفظ: الآن")}
+  catch(e){setStatus("☁️ تعذّر الحفظ (تحقق من الاتصال)")}
+  busy=false}
+function schedule(){if(!user||applying)return;clearTimeout(timer);timer=setTimeout(upload,8000)}
+Storage.prototype.setItem=function(k,v){rawSet.apply(this,arguments);try{if(this===LS&&mine(String(k)))schedule()}catch(e){}};
+async function pullMerge(manual){
+  if(!user||!db)return;
+  try{
+    var snap=await ref().get(),local=collect();
+    if(!snap.exists){await upload();if(manual)say("☁️ تم رفع تقدّمك");return}
+    var cloud=(snap.data()||{}).data||{},m=merge(local,cloud);
+    if(!same(m,local)){
+      applying=true;Object.keys(m).forEach(function(k){rawSet.call(LS,k,m[k])});applying=false;
+      if(!same(m,cloud))await ref().set({data:m,updated:firebase.firestore.FieldValue.serverTimestamp(),v:1});
+      try{sessionStorage.setItem("wrcloudmsg","1")}catch(e){}
+      location.reload();return}
+    if(!same(m,cloud))await upload();
+    if(manual)say("☁️ التقدّم متزامن")
+  }catch(e){setStatus("☁️ تعذّرت المزامنة");if(manual)say("تعذّرت المزامنة، تحقق من الاتصال")}}
+var b1,b2,st;
+function setStatus(t){if(st)st.textContent=t}
+function ui(){
+  var anchor=document.getElementById("m1");if(!anchor||document.getElementById("cloudBtn"))return;
+  b1=document.createElement("button");b1.className="mb";b1.id="cloudBtn";b1.type="button";
+  b2=document.createElement("button");b2.className="mb";b2.type="button";b2.textContent="تسجيل الخروج من السحابة";b2.style.display="none";
+  st=document.createElement("div");st.style.cssText="text-align:center;font-size:13px;opacity:.8;margin:2px 0 6px";
+  anchor.after(b1,b2,st);
+  b1.onclick=function(){if(user){pullMerge(true)}else signIn()};
+  b2.onclick=async function(){try{await upload();await auth.signOut()}catch(e){}};
+  render()}
+function render(){if(!b1)return;
+  if(user){b1.textContent="☁️ مزامنة الآن";b2.style.display="";setStatus("متصل: "+(user.email||"حسابك"))}
+  else{b1.textContent="☁️ حفظ سحابي: تسجيل الدخول";b2.style.display="none";setStatus("")}}
+function native(){try{return !!(window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform())}catch(e){return false}}
+function msg(e){var c=e&&e.code||"";
+  if(c==="auth/invalid-credential"||c==="auth/wrong-password"||c==="auth/user-not-found")return "البريد أو كلمة المرور غير صحيحة";
+  if(c==="auth/email-already-in-use")return "هذا البريد مسجَّل مسبقًا، جرّب «دخول»";
+  if(c==="auth/weak-password")return "كلمة المرور قصيرة (6 أحرف على الأقل)";
+  if(c==="auth/invalid-email")return "البريد الإلكتروني غير صالح";
+  if(c==="auth/too-many-requests")return "محاولات كثيرة، انتظر قليلًا ثم أعد المحاولة";
+  if(c==="auth/network-request-failed")return "لا يوجد اتصال بالإنترنت";
+  if(c==="auth/operation-not-allowed")return "طريقة الدخول غير مفعّلة في Firebase";
+  return "تعذّر تسجيل الدخول"}
+async function googleIn(){
+  var p=new firebase.auth.GoogleAuthProvider();
+  try{await auth.signInWithPopup(p);return ""}
+  catch(e){
+    if(e&&(e.code==="auth/popup-blocked"||e.code==="auth/operation-not-supported-in-this-environment"||e.code==="auth/web-storage-unsupported")){try{await auth.signInWithRedirect(p);return ""}catch(x){return msg(x)}}
+    if(e&&(e.code==="auth/popup-closed-by-user"||e.code==="auth/cancelled-popup-request"))return "";
+    return msg(e)}}
+function signIn(){
+  if(document.getElementById("cloudDlg"))return;
+  var d=document.createElement("div");d.id="cloudDlg";
+  d.style.cssText="position:fixed;inset:0;z-index:99999;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px;direction:rtl";
+  var inp="width:100%;box-sizing:border-box;margin:5px 0;padding:11px;border-radius:10px;border:2px solid #c99d5c;background:#fffdf7;color:#3d2b1a;font:600 16px Tajawal,sans-serif;direction:ltr;text-align:left";
+  var bt="width:100%;margin:5px 0;padding:11px;border-radius:12px;border:2px solid #084540;background:#12736d;color:#fff;font:800 16px Tajawal,sans-serif";
+  d.innerHTML='<div style="width:min(92vw,360px);background:#fff6e2;color:#3d2b1a;border:3px solid #e0a93b;border-radius:18px;padding:16px;font:600 15px Tajawal,sans-serif;text-align:center">'+
+   '<b style="font-size:18px">☁️ الحفظ السحابي</b><p style="margin:6px 0 8px">سجّل الدخول لحفظ تقدّمك واستعادته على أي جهاز.</p>'+
+   '<input id="cdE" type="email" autocomplete="email" placeholder="البريد الإلكتروني" style="'+inp+'">'+
+   '<input id="cdP" type="password" autocomplete="current-password" placeholder="كلمة المرور" style="'+inp+'">'+
+   '<div id="cdM" style="min-height:22px;color:#a3281c;font-size:14px"></div>'+
+   '<button id="cdIn" type="button" style="'+bt+'">دخول</button>'+
+   '<button id="cdUp" type="button" style="'+bt+';background:#e0a93b;color:#3d2b1a;border-color:#a8691c">إنشاء حساب جديد</button>'+
+   (native()?'':'<button id="cdG" type="button" style="'+bt+';background:#fff;color:#3d2b1a;border-color:#c99d5c">الدخول بحساب Google</button>')+
+   '<button id="cdF" type="button" style="background:none;border:0;color:#12736d;font:700 14px Tajawal,sans-serif;margin-top:4px">نسيت كلمة المرور؟</button> '+
+   '<button id="cdX" type="button" style="background:none;border:0;color:#7a6248;font:700 14px Tajawal,sans-serif;margin-top:4px">إغلاق</button></div>';
+  document.body.appendChild(d);
+  var q=function(i){return d.querySelector("#"+i)},m=q("cdM");
+  function done(t){if(t){m.style.color="#a3281c";m.textContent=t}else d.remove()}
+  function run(fn){m.style.color="#7a6248";m.textContent="لحظة…";fn().then(done,function(e){done(msg(e))})}
+  q("cdX").onclick=function(){d.remove()};
+  q("cdIn").onclick=function(){run(async function(){await auth.signInWithEmailAndPassword(q("cdE").value.trim(),q("cdP").value);return ""})};
+  q("cdUp").onclick=function(){run(async function(){await auth.createUserWithEmailAndPassword(q("cdE").value.trim(),q("cdP").value);return ""})};
+  var g=q("cdG");if(g)g.onclick=function(){run(googleIn)};
+  q("cdF").onclick=async function(){var e=q("cdE").value.trim();if(!e){m.style.color="#a3281c";m.textContent="اكتب بريدك أولًا";return}
+    try{await auth.sendPasswordResetEmail(e);m.style.color="#12736d";m.textContent="أُرسل رابط إعادة التعيين إلى بريدك"}catch(x){m.style.color="#a3281c";m.textContent=msg(x)}}}
+function load(src){return new Promise(function(res,rej){var s=document.createElement("script");s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
+async function boot(){
+  try{
+    await load(BASE+"firebase-app-compat.js");
+    await Promise.all([load(BASE+"firebase-auth-compat.js"),load(BASE+"firebase-firestore-compat.js")]);
+    firebase.initializeApp(CFG);auth=firebase.auth();db=firebase.firestore();
+    ui();
+    auth.onAuthStateChanged(function(u){user=u;render();if(u)pullMerge(false)});
+    try{await auth.getRedirectResult()}catch(e){}
+    try{if(sessionStorage.getItem("wrcloudmsg")){sessionStorage.removeItem("wrcloudmsg");setTimeout(function(){say("☁️ تمت استعادة تقدّمك من السحابة")},1200)}}catch(e){}
+    document.addEventListener("visibilitychange",function(){if(document.visibilityState==="hidden"&&user){clearTimeout(timer);upload()}});
+  }catch(e){/* بلا إنترنت أو تعذّر تحميل المكتبة: اللعبة تعمل محليًا كالمعتاد */}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",boot);else boot();
+})();
+</script>
+
+<style id="v64-polish">
+/* ===== v64: الخريطة في الوضع الأفقي — الكرة بكامل الارتفاع والأزرار في عمود جانبي ===== */
+@media (orientation:landscape) and (max-height:560px){
+ html body #mapView:not(#_):not(#_):not(#_){display:grid!important;grid-template-columns:minmax(0,1fr) clamp(232px,32vw,320px);grid-template-rows:auto minmax(0,1fr)}
+ html body #mapView:not(#_):not(#_)>.mh{grid-column:1/-1;grid-row:1;padding-top:calc(3px + env(safe-area-inset-top));padding-bottom:3px}
+ html body #mapView:not(#_):not(#_)>#mapScroll{grid-column:1;grid-row:2;min-height:0}
+ html body #mapView:not(#_):not(#_)>.gbar{grid-column:2;grid-row:2;min-height:0;overflow-y:auto;display:flex;flex-direction:column;justify-content:center;gap:7px;padding:6px 10px calc(6px + env(safe-area-inset-bottom));border-inline-start:2px solid #0004}
+ html body #mapView .gbar .gnav{margin:0;max-width:none}
+ html body #mapView #gChips{flex-wrap:wrap;margin:0;gap:6px}
+ html body #mapView #gChips button{flex:0 0 40px;width:40px;height:40px;aspect-ratio:auto}
+ html body #mapView #gChips button.on{transform:none}
+ html body #mapView #gGo{padding:9px 16px;margin-inline-end:6px}
+ html body #mapView #mapX img{height:34px}html body #mapView #mapCity img{height:34px}
+}
+/* ===== v64: الأجهزة اللوحية الطولية — نفس معادلة الواجهة (--bs) دون سقف 480px ===== */
+@media (min-width:700px) and (min-height:950px) and (orientation:portrait){
+ html:root body:not(#_):not(#_a):not(#_b):not(#_c){--bs:min(calc(100vw - 120px),calc(100dvh - 170px - var(--sh)),700px)!important}
+ html:root body:not(#_):not(#_a):not(#_b):not(#_c)>.top,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>.scene,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>.pu,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>.goal,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>.hud,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>.streak-panel,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>.boss-panel,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>.workers,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>#refInfo,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>#refBottom,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>#refPct,html:root body:not(#_):not(#_a):not(#_b):not(#_c)>#wonderScene{max-width:calc(var(--bs) + 56px)!important}
+ html:root body:not(#_):not(#_a):not(#_b):not(#_c)>.stage{width:calc(var(--bs) + 56px)!important;max-width:calc(var(--bs) + 56px)!important}
+}
+/* ===== v64: مساحة لمس أكبر لعقد الخريطة الصغيرة دون تغيير شكلها ===== */
+html body #mapScroll button.gx::after{content:"";position:absolute;inset:-8px;border-radius:50%}
+html body #mapScroll button.gs{pointer-events:none}
+@media (prefers-reduced-motion:reduce){html body #mapScroll button.gx.ready,#mapScroll .gm.cur img{animation:none!important}}
+</style>
+<style id="fps60-css">.ov{backdrop-filter:none!important}@keyframes mnShine{0%,55%{transform:translateX(0) skewX(-20deg)}100%{transform:translateX(500%) skewX(-20deg)}}</style>
+<script id="fps60-js">/* إيقاف الحركات المتكررة غير المرئية لتوفير المعالج */
+(function(){if(!document.getAnimations||!Element.prototype.checkVisibility)return;var mine=new WeakSet();
+function sweep(){if(document.hidden)return;document.getAnimations().forEach(function(a){var e=a.effect,t=e&&e.target;if(!t||!a.animationName||e.getTiming().iterations!==Infinity)return;
+var v=t.checkVisibility({opacityProperty:true,visibilityProperty:true});
+if(!v&&a.playState==="running"){a.pause();mine.add(a)}else if(v&&mine.has(a)){mine.delete(a);a.play()}})}
+setInterval(sweep,400)})();</script>
+<style id="clear-words">
+html:root body .combo-callout.combo-callout,html:root body .toast.toast,html:root body:not(:has(.ov.on)) #stageAlert#stageAlert{background:transparent!important;border-color:transparent!important;box-shadow:none!important;backdrop-filter:none!important;filter:none!important}
+html:root body .combo-callout.combo-callout::before,html:root body .combo-callout.combo-callout::after,html:root body:not(:has(.ov.on)) #stageAlert#stageAlert::before,html:root body:not(:has(.ov.on)) #stageAlert#stageAlert::after{display:none!important}
+html:root body .combo-callout.combo-callout,html:root body .toast.toast,html:root body:not(:has(.ov.on)) #stageAlert#stageAlert{color:#fff!important;-webkit-text-fill-color:#fff;text-shadow:-1px -1px 0 #2a1600,1px -1px 0 #2a1600,-1px 1px 0 #2a1600,1px 1px 0 #2a1600,0 2px 6px #000!important}
+</style>
 </body>
 </html>
 
@@ -6742,7 +7163,7 @@ html body #cityView.on:not(#_) .city-shell{transform:none}
 @media (prefers-reduced-motion:reduce){html body .ov:not(#_),html body .ov:not(#_)>div,html body #mapView:not(#_),html body #mapView:not(#_)>*,html body #cityView:not(#_) .city-shell{transition-duration:.01s!important;transform:none!important}}
 
 /* حواف الصورة: الخلفية الممتدة مموّهة، والصورة الأمامية تذوب فيها من الأعلى */
-.wbk{filter:blur(5px);transform:scale(1.06)}
+.wbk{filter:blur(2px);transform:scale(1.04)}
 
 /* خريطة المراحل بنفس الهوية */
 html body #mapView .mp-sum div:not(#_){background:var(--u-cream);border:1.5px solid var(--u-gold);color:var(--u-soft);box-shadow:0 2px 0 #c99d5c}
